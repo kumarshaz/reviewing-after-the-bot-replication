@@ -28,6 +28,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039",
+      "relation": "isCitedBy",
+      "resource_type": "publication-workingpaper"
+    },
+    {
       "identifier": "10.5281/zenodo.24452362",
       "relation": "isRelatedTo",
       "resource_type": "dataset"

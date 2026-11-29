@@ -8,7 +8,7 @@ last_updated: "2026-11-28"
 
 # SSRN Working Paper & Zenodo `v1.0.0` Submission Guide
 
-Zenodo `v1.0.0` DOI **`10.5281/zenodo.24641064`** is bound across `CITATION.cff`, `README.md`, `paper/README.md`, and `paper/Reviewing_After_the_Bot_SSRN_Working_Paper.pdf`.
+Zenodo `v1.0.0` DOI **`10.5281/zenodo.24641064`** ([`https://zenodo.org/records/24641064`](https://zenodo.org/records/24641064)) and SSRN Working Paper Draft / Abstract ID **`7766039`** ([`https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039)) are bound across `CITATION.cff`, `.zenodo.json`, `README.md`, `paper/README.md`, and `replication/REPLICATION_EVIDENCE_v1.0.0.md`.
 
 ---
 
@@ -43,12 +43,12 @@ Zenodo `v1.0.0` DOI **`10.5281/zenodo.24641064`** is bound across `CITATION.cff`
 
 ---
 
-## Step 3: Cross-Link the Published SSRN Abstract ID Back to Zenodo
+## Step 3: Cross-Link SSRN Abstract ID `7766039` Back to Zenodo
 
-Once SSRN clears screening and assigns your public URL `https://papers.ssrn.com/sol3/papers.cfm?abstract_id=<SSRN_ID>`:
+Once SSRN clears screening for **`https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039`**:
 
-1. Open the published Zenodo deposit `10.5281/zenodo.24641064` → click **Edit**.
-2. Under **Related identifiers**, add `https://papers.ssrn.com/sol3/papers.cfm?abstract_id=<SSRN_ID>` with relation **`isCitedBy`** (Resource type: *Working paper*).
+1. Open the published Zenodo deposit `10.5281/zenodo.24641064` ([`https://zenodo.org/records/24641064`](https://zenodo.org/records/24641064)) → click **Edit**.
+2. Under **Related identifiers**, add `https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039` with relation **`isCitedBy`** (Resource type: *Working paper*).
 3. Publish the Zenodo metadata update (updating metadata does not alter the dataset archive checksum or mint a new file version).
 
 ---

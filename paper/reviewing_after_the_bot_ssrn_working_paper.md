@@ -2,7 +2,7 @@
 
 **Author:** Shashi Nath Kumar, Independent Researcher ([ORCID: `0009-0001-2864-4241`](https://orcid.org/0009-0001-2864-4241))  
 **Date:** November 28, 2026  
-**Replication Package & Dataset:** Zenodo DOI [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064) · GitHub [`github.com/kumarshaz/reviewing-after-the-bot-replication`](https://github.com/kumarshaz/reviewing-after-the-bot-replication)  
+**Working Paper & Dataset:** SSRN Draft/Abstract ID [`7766039`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039) · Zenodo DOI [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064) · GitHub [`kumarshaz/reviewing-after-the-bot-replication`](https://github.com/kumarshaz/reviewing-after-the-bot-replication)  
 **Companion Practitioner Study:** S. N. Kumar, *"Five Viral Myths of AI Code Review Fatigue—Tested Against 130,000+ Production Pull Requests,"* Replication Dataset DOI [`10.5281/zenodo.24452362`](https://doi.org/10.5281/zenodo.24452362) (SSRN Working Paper Abstract ID `7742641`, under SSRN screening, Nov. 2026)  
 **Keywords:** AI code review, automation bias, review-order anchoring, pull-request governance, SZZ defect attribution, Simpson's paradox, static security analysis, typed decision models, open-science replication  
 **JEL / Computing Classifications:** `C81`, `L86`, `O33` · ACM CCS: *Software and its engineering → Software verification and validation; Software evolution; Empirical software validation*  
@@ -384,6 +384,7 @@ In accordance with transparent scientific and editorial standards, I disclose th
 
 All derived enrichment CSV ledgers, sanitized JSON result summaries, standalone Python pipelines, figure generators, and the zero-fabrication verification suite (`100+` automated assertions checking exact row deduplication, SHA-256 checksums, statistical parity, AST zero-RNG compliance, and zero external leakage) are archived publicly under dual licensing (**Apache-2.0** for code; **CC-BY-4.0** for derived datasets and figures) at:
 
+- **SSRN Working Paper (Draft/Abstract ID):** [`7766039`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039)
 - **Zenodo Dataset & Archive (`v1.0.0`):** DOI [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064)
 - **GitHub Replication Repository:** [`https://github.com/kumarshaz/reviewing-after-the-bot-replication`](https://github.com/kumarshaz/reviewing-after-the-bot-replication)
 - **Companion Practitioner Study & Separate Dataset:** S. N. Kumar, *"Five Viral Myths of AI Code Review Fatigue—Tested Against 130,000+ Production Pull Requests,"* Zenodo DOI [`10.5281/zenodo.24452362`](https://doi.org/10.5281/zenodo.24452362) (SSRN Working Paper Abstract ID `7742641`, under screening).

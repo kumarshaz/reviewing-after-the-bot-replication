@@ -19,9 +19,10 @@ preferred-citation:
       given-names: "Shashi Nath"
       orcid: "https://orcid.org/0009-0001-2864-4241"
   year: 2026
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039"
   institution:
     name: "Independent Researcher"
-  notes: "SSRN Working Paper; Zenodo Dataset DOI: 10.5281/zenodo.24641064; Companion practitioner study: Zenodo 10.5281/zenodo.24452362 (SSRN Abstract ID 7742641)"
+  notes: "SSRN Working Paper (Draft/Abstract ID: 7766039); Zenodo Dataset DOI: 10.5281/zenodo.24641064; Companion practitioner study: Zenodo 10.5281/zenodo.24452362 (SSRN Abstract ID 7742641)"
 keywords:
   - "AI code review"
   - "review-order anchoring"

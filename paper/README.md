@@ -8,7 +8,7 @@ last_updated: "2026-11-28"
 
 # Reviewing After the Bot: Working Paper & Publication Assets
 
-- **[`Reviewing_After_the_Bot_SSRN_Working_Paper.pdf`](Reviewing_After_the_Bot_SSRN_Working_Paper.pdf)** *(SSRN Working Paper — Classic Academic US Letter PDF · 4 multi-panel 300-DPI figures, 9 numbered empirical tables, clickable ORCID & Zenodo Dataset DOI [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064))*
+- **[`Reviewing_After_the_Bot_SSRN_Working_Paper.pdf`](Reviewing_After_the_Bot_SSRN_Working_Paper.pdf)** *(SSRN Working Paper Draft/Abstract ID [`7766039`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039) — Classic Academic US Letter PDF · 4 multi-panel 300-DPI figures, 9 numbered empirical tables, clickable ORCID & Zenodo Dataset DOI [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064))*
 - **[`reviewing_after_the_bot_ssrn_working_paper.md`](reviewing_after_the_bot_ssrn_working_paper.md)** *(Primary Markdown Source — Working Paper)*:  
   *Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects.*
 - **[`ssrn_and_zenodo_submission_guide.md`](ssrn_and_zenodo_submission_guide.md)** *(Release Runbook)*:  
