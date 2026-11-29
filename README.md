@@ -8,7 +8,7 @@ last_updated: "2026-11-28"
 
 # Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects
 
-**Author:** Shashi Nath Kumar · **ORCID:** [`0009-0001-2864-4241`](https://orcid.org/0009-0001-2864-4241) · **Zenodo Dataset DOI:** [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064) (v1.0.0) · **Licenses:** Code [Apache-2.0](LICENSE) · Derived Datasets & Manuscript [CC-BY-4.0](LICENSE)
+**Author:** Shashi Nath Kumar · **ORCID:** [`0009-0001-2864-4241`](https://orcid.org/0009-0001-2864-4241) · **SSRN Draft / Abstract ID:** [`7766039`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039) · **Zenodo Dataset DOI:** [`10.5281/zenodo.24641064`](https://doi.org/10.5281/zenodo.24641064) (v1.0.0) · **Licenses:** Code [Apache-2.0](LICENSE) · Derived Datasets & Manuscript [CC-BY-4.0](LICENSE)
 
 This repository contains the complete open-science replication package and companion enrichment dataset backing ***"Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects"*** (`paper/`). Every finding is computed strictly from genuine public GitHub repository telemetry—with zero synthetic data, zero mocked fixtures, and zero random sampling (`51,436` distinct primary pull requests; `51,440` tool-PR evaluations across `AIDev` [`40,158`], Nov-28 `TypeSafe Jev` [`10,147`], and `CodeReviewBench` [`1,135` evaluations across `1,131` distinct URLs]; anchored on `1,066 / 1,171` reviewed `AIDev` bare-git clones, `1,117` bounded line-level `git blame` PRs, `58 / 72` SAST clones, and `33` Nov-28 `TypeSafe Jev` bare-git clones).
 

@@ -19,6 +19,7 @@ This branch (`verify/v1.0.0-replication-evidence`) preserves an end-to-end clean
 | **Paper Title** | *Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects* |
 | **Zenodo Record URL** | https://zenodo.org/records/24641064 |
 | **Zenodo DOI** | `10.5281/zenodo.24641064` |
+| **SSRN Working Paper (Draft / Abstract ID)** | [`7766039`](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7766039) |
 | **GitHub Release Tag / Commit** | `v1.0.0` (`860be8f` on `main`) |
 | **Downloaded Archive Filename** | `reviewing-after-the-bot-replication-v1.0.0.zip` |
 | **Verified Byte Size** | `5,832,687` bytes (exact match to Zenodo API record `24641064`) |
