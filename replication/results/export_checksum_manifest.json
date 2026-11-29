@@ -1,0 +1,168 @@
+{
+  "scope": "track1_option1",
+  "total_artifacts": 27,
+  "artifacts": [
+    {
+      "relative_path": "jev_vs_prose_tollgate_results.json",
+      "category": "json",
+      "size_bytes": 24343,
+      "sha256": "84abe0d03d17cb828b4680e7054d0d91e391a5309e4a6a4c83cef40f55db990a"
+    },
+    {
+      "relative_path": "msr_aidev_results.json",
+      "category": "json",
+      "size_bytes": 20170,
+      "sha256": "a5a6ef0874d3d19ab5be68ac0de11308634badb842153ee5ca22eef791d293b3"
+    },
+    {
+      "relative_path": "open_vectors_rv01_rv10_results.json",
+      "category": "json",
+      "size_bytes": 49334,
+      "sha256": "014dcb5e146b27dd1cf92f60ec16d5178b5ecb16e0d6b42cd5126c63b2108eec"
+    },
+    {
+      "relative_path": "raw_patch_and_sociotechnical_results.json",
+      "category": "json",
+      "size_bytes": 26246,
+      "sha256": "f7eb1cd297f34119f3940f6f32f5bf97828a6c66175357f6922b6d5523460d21"
+    },
+    {
+      "relative_path": "track1_causal_mechanism_yield_results.json",
+      "category": "json",
+      "size_bytes": 326403,
+      "sha256": "9a63db024278a85ab2b889de7fe8edfe2cc9f4a8968336335dce6ab0db43cc4e"
+    },
+    {
+      "relative_path": "track1_p19a_1171_census_szz_results.json",
+      "category": "json",
+      "size_bytes": 149756,
+      "sha256": "307fb86d467e18c1874a8a5a127e9002052cb1c82d06ad9dc08453b56ba1d475"
+    },
+    {
+      "relative_path": "track1_p19b_line_blame_n1000_results.json",
+      "category": "json",
+      "size_bytes": 26311,
+      "sha256": "097c45a50c934fe9e8e37c816d3ae7dae7e37a28939ea532c3c36d07a6f8e8ce"
+    },
+    {
+      "relative_path": "track1_p19c_jev_nov28_refresh_results.json",
+      "category": "json",
+      "size_bytes": 66193,
+      "sha256": "b7013cc2903d9347d195ac49cec15e1b94bae681c79cf655f212cf13bbba6a77"
+    },
+    {
+      "relative_path": "track1_rii_ablation_and_corpus_audit.json",
+      "category": "json",
+      "size_bytes": 85788,
+      "sha256": "4a4ca6992827407957bd59dc8d996a58d56d412f9b16dfc42c5e54337453d2b1"
+    },
+    {
+      "relative_path": "track1_tse_hardening_results.json",
+      "category": "json",
+      "size_bytes": 71015,
+      "sha256": "229cd8256b87b9c87ea88b35ea68016781f13d135d1aff85e05f31a54223a0ff"
+    },
+    {
+      "relative_path": "TRACK1_CAUSAL_MECHANISM_YIELD_REPORT.md",
+      "category": "markdown_report",
+      "size_bytes": 20824,
+      "sha256": "0a9452fd464319ee1f045614170d754e4604dcb71023da9c485c6fae9e507fdd"
+    },
+    {
+      "relative_path": "TRACK1_P19A_1171_CENSUS_SZZ_REPORT.md",
+      "category": "markdown_report",
+      "size_bytes": 11139,
+      "sha256": "293e202bd88a6c0d6b5048c2f7933558faeda36c86567f239d31dbbd19cd6243"
+    },
+    {
+      "relative_path": "TRACK1_P19B_LINE_BLAME_N1000_REPORT.md",
+      "category": "markdown_report",
+      "size_bytes": 7444,
+      "sha256": "924af4eb1bde29808c01957345b801b50424a4e304dfed7ff2f2347447a4570d"
+    },
+    {
+      "relative_path": "TRACK1_P19C_JEV_NOV28_REFRESH_REPORT.md",
+      "category": "markdown_report",
+      "size_bytes": 8455,
+      "sha256": "9b59afa0a7aa92be05bdee91fc2f918208d8d3d2bda95e1f625d014ff6e9d7f5"
+    },
+    {
+      "relative_path": "TRACK1_RII_ABLATION_AND_CORPUS_AUDIT_REPORT.md",
+      "category": "markdown_report",
+      "size_bytes": 14423,
+      "sha256": "9828259c514a86396d5fb482493c74f4732bf7c6af634826c96e24acfa96df96"
+    },
+    {
+      "relative_path": "TRACK1_TSE_HARDENING_REPORT.md",
+      "category": "markdown_report",
+      "size_bytes": 10250,
+      "sha256": "dfe600119d4acd32af1838499b3353dba832a9908a5de875322e78414cfa5536"
+    },
+    {
+      "relative_path": "data_tables/code_review_bench_15tools_log.csv",
+      "category": "csv_ledger",
+      "size_bytes": 1924,
+      "sha256": "78cccfb40e35bc0324bceca9a49451bbcaa7450e64a1ce2e4aeed8aa13c7b1bd"
+    },
+    {
+      "relative_path": "data_tables/human_veto_overrides_and_dismissals_log.csv",
+      "category": "csv_ledger",
+      "size_bytes": 48386,
+      "sha256": "fcfbfd02dc5fb947460d2094a72b3b2d58f83570e795ec933d421cbe48f63c72"
+    },
+    {
+      "relative_path": "data_tables/track1_bot_first_zeroinline_and_yield_ledger.csv",
+      "category": "csv_ledger",
+      "size_bytes": 1011997,
+      "sha256": "183d797a2f55d6a4dc6f3344585128abb73af93053792db37127952c6cbaeab1"
+    },
+    {
+      "relative_path": "data_tables/track1_p19a_1171_reviewed_repos_szz_ledger.csv",
+      "category": "csv_ledger",
+      "size_bytes": 5009850,
+      "sha256": "23aa997b6adf679730644e6d62ffdcbb108b2bc5e2831bdf109a518f8231d866"
+    },
+    {
+      "relative_path": "data_tables/track1_p19b_line_level_git_blame_n1000_ledger.csv",
+      "category": "csv_ledger",
+      "size_bytes": 472294,
+      "sha256": "7f113348b0c8ffafe6a2864bfc263910b29cdce205584ac64d1411736f221dc3"
+    },
+    {
+      "relative_path": "data_tables/track1_p19c_jev_nov28_subregime_power_log.csv",
+      "category": "csv_ledger",
+      "size_bytes": 1458,
+      "sha256": "57c8af46a8f88c8ae55979c33cda00a5aa7db482580130aa24e55800d9d8dd42"
+    },
+    {
+      "relative_path": "data_tables/track1_p19c_jev_nov28_szz_ledger.csv",
+      "category": "csv_ledger",
+      "size_bytes": 1152553,
+      "sha256": "1a3a4e5a2bec6a34656109703fd0d200f325e1b09d0414486bdbbf051443a4ab"
+    },
+    {
+      "relative_path": "data_tables/track1_rii_ablation_comparison.csv",
+      "category": "csv_ledger",
+      "size_bytes": 5397,
+      "sha256": "2b703a772687fbdefd42d11d732cba42eb082a757280baf023f3654299c562ac"
+    },
+    {
+      "relative_path": "data_tables/track1_tse_bot_first_causal_audit_log.csv",
+      "category": "csv_ledger",
+      "size_bytes": 3226,
+      "sha256": "29cbf5ac105dce00a313348ff1bc63f9de6e2281b2e826507414e7b14d96ddd5"
+    },
+    {
+      "relative_path": "data_tables/track1_tse_multivariable_regression_log.csv",
+      "category": "csv_ledger",
+      "size_bytes": 3607,
+      "sha256": "de363027f25e36d0375c0c7b64de2fde1229a8a7d1640cdb1edc5c68544e8076"
+    },
+    {
+      "relative_path": "data_tables/track1_tse_sast_expanded_szz_log.csv",
+      "category": "csv_ledger",
+      "size_bytes": 124270,
+      "sha256": "1c55d31ec1b26c5275080ec53faf198c8f191bd6c83f21962f70b51731872798"
+    }
+  ]
+}

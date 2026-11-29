@@ -1,0 +1,2095 @@
+{
+  "generated_at_utc": "2026-11-29T00:23:38.356568+00:00",
+  "scope_contract": "Track 1 ONLY — Pillar 3 Wild TypeSafe Jev Nov-28 Refresh (Read-Only on scratch/jev_pr_reviews and scratch/git_clones)",
+  "log_file": "verbose_p19c_track1_jev_nov28_refresh_20261129_002307.log",
+  "nov28_isolated_scratch_dir": "scratch/jev_pr_reviews_track1_nov28",
+  "step1_gharchive_harvest": {
+    "manifest": {
+      "harvest_window_utc": "2026-11-19-00 .. 2026-11-28-20",
+      "hours_requested": 237,
+      "hours_fetched_200": 237,
+      "hours_skipped_404": [],
+      "hours_failed": [],
+      "total_github_events_streamed": 2294370,
+      "mean_events_per_hour": 9680.9,
+      "matched_events_persisted": 5505,
+      "pass1b_new_repo_events_added": 52,
+      "delta_distinct_prs": 4118,
+      "delta_distinct_comments": 2832,
+      "delta_distinct_formal_reviews": 1280,
+      "newly_discovered_jev_repos": {
+        "Levidavidspublic/tempo-rhythm": {
+          "distinct_jev_prs": 7,
+          "jev_signal_events": 7,
+          "patterns": [
+            "jev_judge_eval::nov28_jev_judge_typesafe"
+          ]
+        },
+        "generic-automation-and-it/smooth-ai-report-review": {
+          "distinct_jev_prs": 1,
+          "jev_signal_events": 1,
+          "patterns": [
+            "jev_decision_model_linter::nov28_openrouter_typesafe_jev_dml"
+          ]
+        },
+        "rymanacevedo/SCC": {
+          "distinct_jev_prs": 1,
+          "jev_signal_events": 1,
+          "patterns": [
+            "jev_review_router::nov28_sbxc_jev_router"
+          ]
+        }
+      }
+    },
+    "newly_discovered_jev_repos": {
+      "Levidavidspublic/tempo-rhythm": {
+        "distinct_jev_prs": 7,
+        "jev_signal_events": 7,
+        "patterns": [
+          "jev_judge_eval::nov28_jev_judge_typesafe"
+        ]
+      },
+      "generic-automation-and-it/smooth-ai-report-review": {
+        "distinct_jev_prs": 1,
+        "jev_signal_events": 1,
+        "patterns": [
+          "jev_decision_model_linter::nov28_openrouter_typesafe_jev_dml"
+        ]
+      },
+      "rymanacevedo/SCC": {
+        "distinct_jev_prs": 1,
+        "jev_signal_events": 1,
+        "patterns": [
+          "jev_review_router::nov28_sbxc_jev_router"
+        ]
+      }
+    }
+  },
+  "step2_corpus_merge": {
+    "nov19_baseline_stats": {
+      "total_repos": 215,
+      "total_prs": 6055,
+      "total_merged_prs": 4854,
+      "total_comment_rows": 13891,
+      "total_jev_signal_rows_incl_overdrafter": 688,
+      "total_jev_signal_rows_excl_overdrafter": 641,
+      "total_jev_prs_excl_overdrafter": 523,
+      "total_jev_repos_excl_overdrafter": 14
+    },
+    "nov28_merged_stats": {
+      "total_repos": 218,
+      "total_prs": 10147,
+      "total_merged_prs_gharchive_only": 5218,
+      "total_merged_prs_reconciled": 5987,
+      "total_comment_rows": 16718,
+      "total_jev_signal_rows_incl_overdrafter": 703,
+      "total_jev_signal_rows_excl_overdrafter": 656,
+      "total_jev_prs_excl_overdrafter": 538,
+      "total_jev_repos_excl_overdrafter": 18,
+      "new_gharchive_prs_opened": 4092,
+      "new_gharchive_comments": 2827,
+      "baseline_prs_merged_via_gharchive": 2,
+      "baseline_prs_closed_via_gharchive": 2,
+      "baseline_or_delta_prs_merged_via_baregit_sync": 769,
+      "baregit_coauthor_merged_only_diagnostic": 1556,
+      "author_origin_method_note": "Strictly pre-merge (author_login, author_type, head_ref) to avoid 100%-merged survivorship bias from post-merge mainline Co-Authored-By trailers."
+    },
+    "repo_jev_growth": [
+      {
+        "repo_full_name": "getsentry/sentry",
+        "nov19_jev_prs": 163,
+        "nov28_jev_prs": 163,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "marufeuille/xteink-read-later",
+        "nov19_jev_prs": 104,
+        "nov28_jev_prs": 104,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "craftmilldev/loopway",
+        "nov19_jev_prs": 95,
+        "nov28_jev_prs": 95,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "craftmilldev/sesh",
+        "nov19_jev_prs": 54,
+        "nov28_jev_prs": 54,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "jaubut/claude-companion",
+        "nov19_jev_prs": 51,
+        "nov28_jev_prs": 52,
+        "delta_jev_prs": 1,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "Tgenz1213/ArchGuard",
+        "nov19_jev_prs": 24,
+        "nov28_jev_prs": 24,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "mirrorstack-ai/mirrorstack-cli",
+        "nov19_jev_prs": 20,
+        "nov28_jev_prs": 20,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "Levidavidspublic/tempo-rhythm",
+        "nov19_jev_prs": 0,
+        "nov28_jev_prs": 7,
+        "delta_jev_prs": 7,
+        "newly_discovered": true
+      },
+      {
+        "repo_full_name": "marcusbandit/Anibeam",
+        "nov19_jev_prs": 1,
+        "nov28_jev_prs": 5,
+        "delta_jev_prs": 4,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "fabiankaegy/pr-risk",
+        "nov19_jev_prs": 4,
+        "nov28_jev_prs": 4,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "craftmilldev/sfml",
+        "nov19_jev_prs": 2,
+        "nov28_jev_prs": 2,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "getsentry/sentry-php",
+        "nov19_jev_prs": 2,
+        "nov28_jev_prs": 2,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "generic-automation-and-it/smooth-ai-report-review",
+        "nov19_jev_prs": 0,
+        "nov28_jev_prs": 1,
+        "delta_jev_prs": 1,
+        "newly_discovered": true
+      },
+      {
+        "repo_full_name": "misty-step/chrondle",
+        "nov19_jev_prs": 1,
+        "nov28_jev_prs": 1,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "qnimbus/home-lab",
+        "nov19_jev_prs": 1,
+        "nov28_jev_prs": 1,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "rymanacevedo/SCC",
+        "nov19_jev_prs": 0,
+        "nov28_jev_prs": 1,
+        "delta_jev_prs": 1,
+        "newly_discovered": true
+      },
+      {
+        "repo_full_name": "Shahrukh-cyber/jev-pr-reviewer",
+        "nov19_jev_prs": 1,
+        "nov28_jev_prs": 1,
+        "delta_jev_prs": 0,
+        "newly_discovered": false
+      },
+      {
+        "repo_full_name": "verJSON/.github",
+        "nov19_jev_prs": 0,
+        "nov28_jev_prs": 1,
+        "delta_jev_prs": 1,
+        "newly_discovered": true
+      }
+    ],
+    "clone_summary": {
+      "clones_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev",
+      "target_count": 33,
+      "ready_count": 33,
+      "failed_count": 0,
+      "repositories": [
+        {
+          "repo_full_name": "Advanced-Digital-Marketing-LTDA/island-life-custom-pools",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/Advanced-Digital-Marketing-LTDA__island-life-custom-pools.git",
+          "head_utc": "2026-11-20T12:38:11-03:00",
+          "elapsed_sec": 0.33,
+          "error": ""
+        },
+        {
+          "repo_full_name": "career-ops-hq/career-ops",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/career-ops-hq__career-ops.git",
+          "head_utc": "2026-11-28T21:06:33+01:00",
+          "elapsed_sec": 0.31,
+          "error": ""
+        },
+        {
+          "repo_full_name": "craftmilldev/loopway",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/craftmilldev__loopway.git",
+          "head_utc": "2026-11-25T09:52:39-05:00",
+          "elapsed_sec": 0.32,
+          "error": ""
+        },
+        {
+          "repo_full_name": "craftmilldev/sesh",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/craftmilldev__sesh.git",
+          "head_utc": "2026-11-01T23:00:04-05:00",
+          "elapsed_sec": 0.32,
+          "error": ""
+        },
+        {
+          "repo_full_name": "craftmilldev/sfml",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/craftmilldev__sfml.git",
+          "head_utc": "2026-11-01T22:59:26-05:00",
+          "elapsed_sec": 0.32,
+          "error": ""
+        },
+        {
+          "repo_full_name": "fabiankaegy/pr-risk",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/fabiankaegy__pr-risk.git",
+          "head_utc": "2026-10-08T23:15:11+02:00",
+          "elapsed_sec": 0.31,
+          "error": ""
+        },
+        {
+          "repo_full_name": "generic-automation-and-it/smooth-ai-report-review",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/generic-automation-and-it__smooth-ai-report-review.git",
+          "head_utc": "2026-11-20T18:14:37+01:00",
+          "elapsed_sec": 0.34,
+          "error": ""
+        },
+        {
+          "repo_full_name": "getsentry/sentry",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/getsentry__sentry.git",
+          "head_utc": "2026-11-27T23:26:09+00:00",
+          "elapsed_sec": 1.14,
+          "error": ""
+        },
+        {
+          "repo_full_name": "getsentry/sentry-php",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/getsentry__sentry-php.git",
+          "head_utc": "2026-11-28T18:21:01+01:00",
+          "elapsed_sec": 0.31,
+          "error": ""
+        },
+        {
+          "repo_full_name": "grixu/cc-toolkit",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/grixu__cc-toolkit.git",
+          "head_utc": "2026-11-28T23:39:59+01:00",
+          "elapsed_sec": 0.32,
+          "error": ""
+        },
+        {
+          "repo_full_name": "jaubut/claude-companion",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/jaubut__claude-companion.git",
+          "head_utc": "2026-11-28T19:07:02-05:00",
+          "elapsed_sec": 0.46,
+          "error": ""
+        },
+        {
+          "repo_full_name": "jeff-kunkun/multica",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/jeff-kunkun__multica.git",
+          "head_utc": "2026-11-05T00:27:34+08:00",
+          "elapsed_sec": 0.33,
+          "error": ""
+        },
+        {
+          "repo_full_name": "Jev-Engineering/jraphyte",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/Jev-Engineering__jraphyte.git",
+          "head_utc": "2026-11-17T22:28:55-05:00",
+          "elapsed_sec": 0.38,
+          "error": ""
+        },
+        {
+          "repo_full_name": "Levidavidspublic/tempo-rhythm",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/Levidavidspublic__tempo-rhythm.git",
+          "head_utc": "2026-11-28T17:28:47+00:00",
+          "elapsed_sec": 0.45,
+          "error": ""
+        },
+        {
+          "repo_full_name": "lolotam/eyadex",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/lolotam__eyadex.git",
+          "head_utc": "2026-11-19T23:47:54+03:00",
+          "elapsed_sec": 0.34,
+          "error": ""
+        },
+        {
+          "repo_full_name": "lolotam/MergePilot",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/lolotam__MergePilot.git",
+          "head_utc": "2026-11-24T08:07:19+03:00",
+          "elapsed_sec": 0.36,
+          "error": ""
+        },
+        {
+          "repo_full_name": "lolotam/PayPos.systems",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/lolotam__PayPos.systems.git",
+          "head_utc": "2026-11-29T01:42:08+03:00",
+          "elapsed_sec": 0.45,
+          "error": ""
+        },
+        {
+          "repo_full_name": "lolotam/POSTORA",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/lolotam__POSTORA.git",
+          "head_utc": "2026-11-28T20:34:53+03:00",
+          "elapsed_sec": 0.35,
+          "error": ""
+        },
+        {
+          "repo_full_name": "marcusbandit/Anibeam",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/marcusbandit__Anibeam.git",
+          "head_utc": "2026-11-28T23:14:47+01:00",
+          "elapsed_sec": 0.3,
+          "error": ""
+        },
+        {
+          "repo_full_name": "markjspivey-xwisee/interego",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/markjspivey-xwisee__interego.git",
+          "head_utc": "2026-11-27T21:20:08-05:00",
+          "elapsed_sec": 0.4,
+          "error": ""
+        },
+        {
+          "repo_full_name": "marufeuille/xteink-read-later",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/marufeuille__xteink-read-later.git",
+          "head_utc": "2026-10-06T12:22:27+09:00",
+          "elapsed_sec": 0.28,
+          "error": ""
+        },
+        {
+          "repo_full_name": "mirrorstack-ai/mirrorstack-cli",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/mirrorstack-ai__mirrorstack-cli.git",
+          "head_utc": "2026-11-28T18:27:03+08:00",
+          "elapsed_sec": 0.34,
+          "error": ""
+        },
+        {
+          "repo_full_name": "misty-step/chrondle",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/misty-step__chrondle.git",
+          "head_utc": "2026-11-19T02:44:57+00:00",
+          "elapsed_sec": 0.31,
+          "error": ""
+        },
+        {
+          "repo_full_name": "OpenHands/OpenHands",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/OpenHands__OpenHands.git",
+          "head_utc": "2026-11-28T07:01:11-05:00",
+          "elapsed_sec": 0.71,
+          "error": ""
+        },
+        {
+          "repo_full_name": "OpenHands/software-agent-sdk",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/OpenHands__software-agent-sdk.git",
+          "head_utc": "2026-11-28T19:01:29-05:00",
+          "elapsed_sec": 0.5,
+          "error": ""
+        },
+        {
+          "repo_full_name": "PostHog/posthog",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/PostHog__posthog.git",
+          "head_utc": "2026-11-28T23:39:23+00:00",
+          "elapsed_sec": 2.37,
+          "error": ""
+        },
+        {
+          "repo_full_name": "qnimbus/home-lab",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/qnimbus__home-lab.git",
+          "head_utc": "2026-11-28T22:37:48+01:00",
+          "elapsed_sec": 0.3,
+          "error": ""
+        },
+        {
+          "repo_full_name": "rymanacevedo/SCC",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/rymanacevedo__SCC.git",
+          "head_utc": "2026-11-27T12:54:36-07:00",
+          "elapsed_sec": 0.37,
+          "error": ""
+        },
+        {
+          "repo_full_name": "sazlin/loadout",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/sazlin__loadout.git",
+          "head_utc": "2026-11-28T04:09:34-08:00",
+          "elapsed_sec": 0.47,
+          "error": ""
+        },
+        {
+          "repo_full_name": "Shahrukh-cyber/jev-pr-reviewer",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/Shahrukh-cyber__jev-pr-reviewer.git",
+          "head_utc": "2026-09-24T12:20:36+05:00",
+          "elapsed_sec": 0.5,
+          "error": ""
+        },
+        {
+          "repo_full_name": "Tgenz1213/ArchGuard",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/Tgenz1213__ArchGuard.git",
+          "head_utc": "2026-11-25T08:00:30-06:00",
+          "elapsed_sec": 0.49,
+          "error": ""
+        },
+        {
+          "repo_full_name": "verJSON/.github",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/verJSON__.github.git",
+          "head_utc": "2026-11-28T17:44:58-05:00",
+          "elapsed_sec": 0.48,
+          "error": ""
+        },
+        {
+          "repo_full_name": "zeroasterisk/aaif-wiki",
+          "status": "fetched",
+          "bare_dir": "scratch/jev_pr_reviews_track1_nov28/git_clones_jev/zeroasterisk__aaif-wiki.git",
+          "head_utc": "2026-11-23T10:40:48+00:00",
+          "elapsed_sec": 1.33,
+          "error": ""
+        }
+      ]
+    },
+    "subregime_gharchive_only": {
+      "sub_regime_merge_table": [
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 18,
+          "merged_k": 10,
+          "merge_pct": 55.56,
+          "merge_ci95": [
+            33.72,
+            75.44
+          ],
+          "median_bot_chars": 64.0,
+          "n_repos": 1,
+          "repos": "getsentry/sentry"
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 40,
+          "merged_k": 23,
+          "merge_pct": 57.5,
+          "merge_ci95": [
+            42.2,
+            71.49
+          ],
+          "median_bot_chars": 593.0,
+          "n_repos": 1,
+          "repos": "getsentry/sentry"
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Clean",
+          "n_prs": 31,
+          "merged_k": 26,
+          "merge_pct": 83.87,
+          "merge_ci95": [
+            67.37,
+            92.91
+          ],
+          "median_bot_chars": 64.0,
+          "n_repos": 1,
+          "repos": "getsentry/sentry"
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 77,
+          "merged_k": 46,
+          "merge_pct": 59.74,
+          "merge_ci95": [
+            48.58,
+            69.98
+          ],
+          "median_bot_chars": 614.0,
+          "n_repos": 3,
+          "repos": "getsentry/sentry;getsentry/sentry-php;generic-automation-and-it/smooth-ai-report-review"
+        },
+        {
+          "bot_family": "jev_judge_eval",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 7,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            35.43
+          ],
+          "median_bot_chars": 455.0,
+          "n_repos": 1,
+          "repos": "Levidavidspublic/tempo-rhythm"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 4,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            48.99
+          ],
+          "median_bot_chars": 1075.0,
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "median_bot_chars": 1285.0,
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 132,
+          "merged_k": 129,
+          "merge_pct": 97.73,
+          "merge_ci95": [
+            93.53,
+            99.22
+          ],
+          "median_bot_chars": 555.0,
+          "n_repos": 5,
+          "repos": "craftmilldev/sesh;Tgenz1213/ArchGuard;craftmilldev/sfml;marufeuille/xteink-read-later;craftmilldev/loopway"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 131,
+          "merged_k": 129,
+          "merge_pct": 98.47,
+          "merge_ci95": [
+            94.6,
+            99.58
+          ],
+          "median_bot_chars": 935.0,
+          "n_repos": 6,
+          "repos": "Tgenz1213/ArchGuard;craftmilldev/sesh;marufeuille/xteink-read-later;craftmilldev/loopway;qnimbus/home-lab;craftmilldev/sfml"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 23,
+          "merged_k": 18,
+          "merge_pct": 78.26,
+          "merge_ci95": [
+            58.1,
+            90.34
+          ],
+          "median_bot_chars": 309.0,
+          "n_repos": 5,
+          "repos": "marufeuille/xteink-read-later;Shahrukh-cyber/jev-pr-reviewer;verJSON/.github;Tgenz1213/ArchGuard;fabiankaegy/pr-risk"
+        },
+        {
+          "bot_family": "jev_review_router",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Clean",
+          "n_prs": 11,
+          "merged_k": 10,
+          "merge_pct": 90.91,
+          "merge_ci95": [
+            62.26,
+            98.38
+          ],
+          "median_bot_chars": 165.0,
+          "n_repos": 1,
+          "repos": "jaubut/claude-companion"
+        },
+        {
+          "bot_family": "jev_review_router",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 42,
+          "merged_k": 31,
+          "merge_pct": 73.81,
+          "merge_ci95": [
+            58.93,
+            84.7
+          ],
+          "median_bot_chars": 157.0,
+          "n_repos": 2,
+          "repos": "rymanacevedo/SCC;jaubut/claude-companion"
+        },
+        {
+          "bot_family": "jev_taste_policy_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 18,
+          "merged_k": 4,
+          "merge_pct": 22.22,
+          "merge_ci95": [
+            9.0,
+            45.21
+          ],
+          "median_bot_chars": 294.0,
+          "n_repos": 1,
+          "repos": "mirrorstack-ai/mirrorstack-cli"
+        },
+        {
+          "bot_family": "jev_way_of_working_advisor",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "median_bot_chars": 1336.0,
+          "n_repos": 1,
+          "repos": "misty-step/chrondle"
+        }
+      ],
+      "paired_subregime_contrasts": [
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Coding_Agent",
+          "clean_k_n": "10/18",
+          "clean_merge_pct": 55.56,
+          "flagged_k_n": "23/40",
+          "flagged_merge_pct": 57.5,
+          "diff_pp_flagged_minus_clean": 1.94,
+          "z_stat": -0.138,
+          "z_p_value": 0.8899714525202971,
+          "fisher_p": 1.0,
+          "asymptotic_z_power_pct": 5.22,
+          "exact_fisher_power_pct": 4.31,
+          "exact_fisher_power_for_minus23_34pp_pct": 35.2,
+          "cohens_h_required_80pct": 0.7952,
+          "asymptotic_mde_80_down_pp": -37.14,
+          "asymptotic_mde_80_up_pp": 33.81,
+          "exact_fisher_mde_80_down_pp": -38.9,
+          "exact_fisher_mde_80_up_pp": 35.18,
+          "power_classification": "UNDERPOWERED_EXPLORATORY",
+          "repos": "getsentry/sentry",
+          "bh_fdr_q": 1.0,
+          "survives_bh_fdr_0_05": false
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Human_Engineer",
+          "clean_k_n": "26/31",
+          "clean_merge_pct": 83.87,
+          "flagged_k_n": "46/77",
+          "flagged_merge_pct": 59.74,
+          "diff_pp_flagged_minus_clean": -24.13,
+          "z_stat": 2.407,
+          "z_p_value": 0.016105034401648677,
+          "fisher_p": 0.0230749281160522,
+          "asymptotic_z_power_pct": 73.15,
+          "exact_fisher_power_pct": 67.86,
+          "exact_fisher_power_for_minus23_34pp_pct": 64.93,
+          "cohens_h_required_80pct": 0.5959,
+          "asymptotic_mde_80_down_pp": -26.48,
+          "asymptotic_mde_80_up_pp": 14.81,
+          "exact_fisher_mde_80_down_pp": -27.98,
+          "exact_fisher_mde_80_up_pp": 15.24,
+          "power_classification": "MODERATELY_POWERED_SIGNIFICANT (60-79% exact Fisher)",
+          "repos": "generic-automation-and-it/smooth-ai-report-review;getsentry/sentry;getsentry/sentry-php",
+          "bh_fdr_q": 0.0922997124642088,
+          "survives_bh_fdr_0_05": false
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Coding_Agent",
+          "clean_k_n": "129/132",
+          "clean_merge_pct": 97.73,
+          "flagged_k_n": "129/131",
+          "flagged_merge_pct": 98.47,
+          "diff_pp_flagged_minus_clean": 0.75,
+          "z_stat": -0.443,
+          "z_p_value": 0.6578052869302689,
+          "fisher_p": 1.0,
+          "asymptotic_z_power_pct": 7.3,
+          "exact_fisher_power_pct": 1.72,
+          "exact_fisher_power_for_minus23_34pp_pct": 100.0,
+          "cohens_h_required_80pct": 0.3455,
+          "asymptotic_mde_80_down_pp": -7.87,
+          "asymptotic_mde_80_up_pp": null,
+          "exact_fisher_mde_80_down_pp": -8.31,
+          "exact_fisher_mde_80_up_pp": null,
+          "power_classification": "POWERED_NULL_AGAINST_DETERRENCE_BENCHMARK",
+          "repos": "Tgenz1213/ArchGuard;craftmilldev/loopway;craftmilldev/sesh;craftmilldev/sfml;marufeuille/xteink-read-later;qnimbus/home-lab",
+          "bh_fdr_q": 1.0,
+          "survives_bh_fdr_0_05": false
+        },
+        {
+          "bot_family": "jev_review_router",
+          "author_origin": "Human_Engineer",
+          "clean_k_n": "10/11",
+          "clean_merge_pct": 90.91,
+          "flagged_k_n": "31/42",
+          "flagged_merge_pct": 73.81,
+          "diff_pp_flagged_minus_clean": -17.1,
+          "z_stat": 1.206,
+          "z_p_value": 0.2276952437579043,
+          "fisher_p": 0.42087226857942395,
+          "asymptotic_z_power_pct": 27.6,
+          "exact_fisher_power_pct": 10.5,
+          "exact_fisher_power_for_minus23_34pp_pct": 24.57,
+          "cohens_h_required_80pct": 0.9489,
+          "asymptotic_mde_80_down_pp": -40.44,
+          "asymptotic_mde_80_up_pp": null,
+          "exact_fisher_mde_80_down_pp": -44.43,
+          "exact_fisher_mde_80_up_pp": null,
+          "power_classification": "UNDERPOWERED_EXPLORATORY",
+          "repos": "jaubut/claude-companion;rymanacevedo/SCC",
+          "bh_fdr_q": 0.8417445371588479,
+          "survives_bh_fdr_0_05": false
+        }
+      ],
+      "single_arm_subregime_cells": [
+        {
+          "bot_family": "jev_judge_eval",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 7,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            35.43
+          ],
+          "n_repos": 1,
+          "repos": "Levidavidspublic/tempo-rhythm",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 4,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            48.99
+          ],
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 23,
+          "merged_k": 18,
+          "merge_pct": 78.26,
+          "merge_ci95": [
+            58.1,
+            90.34
+          ],
+          "n_repos": 5,
+          "repos": "marufeuille/xteink-read-later;Shahrukh-cyber/jev-pr-reviewer;verJSON/.github;Tgenz1213/ArchGuard;fabiankaegy/pr-risk",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_taste_policy_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 18,
+          "merged_k": 4,
+          "merge_pct": 22.22,
+          "merge_ci95": [
+            9.0,
+            45.21
+          ],
+          "n_repos": 1,
+          "repos": "mirrorstack-ai/mirrorstack-cli",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_way_of_working_advisor",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "n_repos": 1,
+          "repos": "misty-step/chrondle",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        }
+      ]
+    },
+    "subregime_reconciled_nov28": {
+      "sub_regime_merge_table": [
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 18,
+          "merged_k": 12,
+          "merge_pct": 66.67,
+          "merge_ci95": [
+            43.75,
+            83.72
+          ],
+          "median_bot_chars": 64.0,
+          "n_repos": 1,
+          "repos": "getsentry/sentry"
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 40,
+          "merged_k": 27,
+          "merge_pct": 67.5,
+          "merge_ci95": [
+            52.02,
+            79.92
+          ],
+          "median_bot_chars": 593.0,
+          "n_repos": 1,
+          "repos": "getsentry/sentry"
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Clean",
+          "n_prs": 31,
+          "merged_k": 28,
+          "merge_pct": 90.32,
+          "merge_ci95": [
+            75.1,
+            96.65
+          ],
+          "median_bot_chars": 64.0,
+          "n_repos": 1,
+          "repos": "getsentry/sentry"
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 77,
+          "merged_k": 55,
+          "merge_pct": 71.43,
+          "merge_ci95": [
+            60.51,
+            80.31
+          ],
+          "median_bot_chars": 614.0,
+          "n_repos": 3,
+          "repos": "getsentry/sentry;getsentry/sentry-php;generic-automation-and-it/smooth-ai-report-review"
+        },
+        {
+          "bot_family": "jev_judge_eval",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 7,
+          "merged_k": 7,
+          "merge_pct": 100.0,
+          "merge_ci95": [
+            64.57,
+            100.0
+          ],
+          "median_bot_chars": 455.0,
+          "n_repos": 1,
+          "repos": "Levidavidspublic/tempo-rhythm"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 4,
+          "merged_k": 2,
+          "merge_pct": 50.0,
+          "merge_ci95": [
+            15.0,
+            85.0
+          ],
+          "median_bot_chars": 1075.0,
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "median_bot_chars": 1285.0,
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 132,
+          "merged_k": 129,
+          "merge_pct": 97.73,
+          "merge_ci95": [
+            93.53,
+            99.22
+          ],
+          "median_bot_chars": 555.0,
+          "n_repos": 5,
+          "repos": "craftmilldev/sesh;marufeuille/xteink-read-later;Tgenz1213/ArchGuard;craftmilldev/sfml;craftmilldev/loopway"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 131,
+          "merged_k": 129,
+          "merge_pct": 98.47,
+          "merge_ci95": [
+            94.6,
+            99.58
+          ],
+          "median_bot_chars": 935.0,
+          "n_repos": 6,
+          "repos": "craftmilldev/sesh;Tgenz1213/ArchGuard;marufeuille/xteink-read-later;craftmilldev/loopway;qnimbus/home-lab;craftmilldev/sfml"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 23,
+          "merged_k": 20,
+          "merge_pct": 86.96,
+          "merge_ci95": [
+            67.87,
+            95.46
+          ],
+          "median_bot_chars": 309.0,
+          "n_repos": 5,
+          "repos": "marufeuille/xteink-read-later;verJSON/.github;Shahrukh-cyber/jev-pr-reviewer;Tgenz1213/ArchGuard;fabiankaegy/pr-risk"
+        },
+        {
+          "bot_family": "jev_review_router",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Clean",
+          "n_prs": 11,
+          "merged_k": 10,
+          "merge_pct": 90.91,
+          "merge_ci95": [
+            62.26,
+            98.38
+          ],
+          "median_bot_chars": 165.0,
+          "n_repos": 1,
+          "repos": "jaubut/claude-companion"
+        },
+        {
+          "bot_family": "jev_review_router",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 42,
+          "merged_k": 32,
+          "merge_pct": 76.19,
+          "merge_ci95": [
+            61.47,
+            86.52
+          ],
+          "median_bot_chars": 157.0,
+          "n_repos": 2,
+          "repos": "rymanacevedo/SCC;jaubut/claude-companion"
+        },
+        {
+          "bot_family": "jev_taste_policy_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 18,
+          "merged_k": 4,
+          "merge_pct": 22.22,
+          "merge_ci95": [
+            9.0,
+            45.21
+          ],
+          "median_bot_chars": 294.0,
+          "n_repos": 1,
+          "repos": "mirrorstack-ai/mirrorstack-cli"
+        },
+        {
+          "bot_family": "jev_way_of_working_advisor",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "median_bot_chars": 1336.0,
+          "n_repos": 1,
+          "repos": "misty-step/chrondle"
+        }
+      ],
+      "paired_subregime_contrasts": [
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Coding_Agent",
+          "clean_k_n": "12/18",
+          "clean_merge_pct": 66.67,
+          "flagged_k_n": "27/40",
+          "flagged_merge_pct": 67.5,
+          "diff_pp_flagged_minus_clean": 0.83,
+          "z_stat": -0.063,
+          "z_p_value": 0.9501176675650953,
+          "fisher_p": 1.0,
+          "asymptotic_z_power_pct": 5.04,
+          "exact_fisher_power_pct": 3.62,
+          "exact_fisher_power_for_minus23_34pp_pct": 34.7,
+          "cohens_h_required_80pct": 0.7952,
+          "asymptotic_mde_80_down_pp": -38.65,
+          "asymptotic_mde_80_up_pp": 28.66,
+          "exact_fisher_mde_80_down_pp": -39.81,
+          "exact_fisher_mde_80_up_pp": 29.42,
+          "power_classification": "UNDERPOWERED_EXPLORATORY",
+          "repos": "getsentry/sentry",
+          "bh_fdr_q": 1.0,
+          "survives_bh_fdr_0_05": false
+        },
+        {
+          "bot_family": "jev_decision_model_linter",
+          "author_origin": "Human_Engineer",
+          "clean_k_n": "28/31",
+          "clean_merge_pct": 90.32,
+          "flagged_k_n": "55/77",
+          "flagged_merge_pct": 71.43,
+          "diff_pp_flagged_minus_clean": -18.89,
+          "z_stat": 2.106,
+          "z_p_value": 0.03520654582394078,
+          "fisher_p": 0.04366981944663198,
+          "asymptotic_z_power_pct": 64.36,
+          "exact_fisher_power_pct": 53.56,
+          "exact_fisher_power_for_minus23_34pp_pct": 71.96,
+          "cohens_h_required_80pct": 0.5959,
+          "asymptotic_mde_80_down_pp": -23.54,
+          "asymptotic_mde_80_up_pp": 9.64,
+          "exact_fisher_mde_80_down_pp": -25.71,
+          "exact_fisher_mde_80_up_pp": null,
+          "power_classification": "UNDERPOWERED_EXPLORATORY",
+          "repos": "generic-automation-and-it/smooth-ai-report-review;getsentry/sentry;getsentry/sentry-php",
+          "bh_fdr_q": 0.17467927778652792,
+          "survives_bh_fdr_0_05": false
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Coding_Agent",
+          "clean_k_n": "129/132",
+          "clean_merge_pct": 97.73,
+          "flagged_k_n": "129/131",
+          "flagged_merge_pct": 98.47,
+          "diff_pp_flagged_minus_clean": 0.75,
+          "z_stat": -0.443,
+          "z_p_value": 0.6578052869302689,
+          "fisher_p": 1.0,
+          "asymptotic_z_power_pct": 7.3,
+          "exact_fisher_power_pct": 1.72,
+          "exact_fisher_power_for_minus23_34pp_pct": 100.0,
+          "cohens_h_required_80pct": 0.3455,
+          "asymptotic_mde_80_down_pp": -7.87,
+          "asymptotic_mde_80_up_pp": null,
+          "exact_fisher_mde_80_down_pp": -8.31,
+          "exact_fisher_mde_80_up_pp": null,
+          "power_classification": "POWERED_NULL_AGAINST_DETERRENCE_BENCHMARK",
+          "repos": "Tgenz1213/ArchGuard;craftmilldev/loopway;craftmilldev/sesh;craftmilldev/sfml;marufeuille/xteink-read-later;qnimbus/home-lab",
+          "bh_fdr_q": 1.0,
+          "survives_bh_fdr_0_05": false
+        },
+        {
+          "bot_family": "jev_review_router",
+          "author_origin": "Human_Engineer",
+          "clean_k_n": "10/11",
+          "clean_merge_pct": 90.91,
+          "flagged_k_n": "32/42",
+          "flagged_merge_pct": 76.19,
+          "diff_pp_flagged_minus_clean": -14.72,
+          "z_stat": 1.072,
+          "z_p_value": 0.28393059324813397,
+          "fisher_p": 0.422764842865112,
+          "asymptotic_z_power_pct": 22.48,
+          "exact_fisher_power_pct": 6.45,
+          "exact_fisher_power_for_minus23_34pp_pct": 24.57,
+          "cohens_h_required_80pct": 0.9489,
+          "asymptotic_mde_80_down_pp": -40.44,
+          "asymptotic_mde_80_up_pp": null,
+          "exact_fisher_mde_80_down_pp": -44.43,
+          "exact_fisher_mde_80_up_pp": null,
+          "power_classification": "UNDERPOWERED_EXPLORATORY",
+          "repos": "jaubut/claude-companion;rymanacevedo/SCC",
+          "bh_fdr_q": 0.845529685730224,
+          "survives_bh_fdr_0_05": false
+        }
+      ],
+      "single_arm_subregime_cells": [
+        {
+          "bot_family": "jev_judge_eval",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 7,
+          "merged_k": 7,
+          "merge_pct": 100.0,
+          "merge_ci95": [
+            64.57,
+            100.0
+          ],
+          "n_repos": 1,
+          "repos": "Levidavidspublic/tempo-rhythm",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Flagged",
+          "n_prs": 4,
+          "merged_k": 2,
+          "merge_pct": 50.0,
+          "merge_ci95": [
+            15.0,
+            85.0
+          ],
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_loop_review_gate",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "n_repos": 1,
+          "repos": "marcusbandit/Anibeam",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_pr_risk_histogram",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 23,
+          "merged_k": 20,
+          "merge_pct": 86.96,
+          "merge_ci95": [
+            67.87,
+            95.46
+          ],
+          "n_repos": 5,
+          "repos": "marufeuille/xteink-read-later;verJSON/.github;Shahrukh-cyber/jev-pr-reviewer;Tgenz1213/ArchGuard;fabiankaegy/pr-risk",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_taste_policy_gate",
+          "author_origin": "Coding_Agent",
+          "arm": "Jev_Clean",
+          "n_prs": 18,
+          "merged_k": 4,
+          "merge_pct": 22.22,
+          "merge_ci95": [
+            9.0,
+            45.21
+          ],
+          "n_repos": 1,
+          "repos": "mirrorstack-ai/mirrorstack-cli",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        },
+        {
+          "bot_family": "jev_way_of_working_advisor",
+          "author_origin": "Human_Engineer",
+          "arm": "Jev_Flagged",
+          "n_prs": 1,
+          "merged_k": 0,
+          "merge_pct": 0.0,
+          "merge_ci95": [
+            0.0,
+            79.35
+          ],
+          "n_repos": 1,
+          "repos": "misty-step/chrondle",
+          "contrast_feasible": false,
+          "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+        }
+      ]
+    }
+  },
+  "step3_szz_maturity": {
+    "snapshot_utc": "2026-11-29T00:23:33.603651+00:00",
+    "isolated_clones_scope": "Active Jev adopter bare clones in git_clones_jev/ (zero writes to scratch/git_clones/)",
+    "total_jev_adopter_repos_linked": 29,
+    "total_merged_prs_linked": 4058,
+    "total_jev_signaled_prs_linked": 439,
+    "windows": {
+      "active_repo_horizon_14d_all": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 119,
+            "bugs_k": 73,
+            "szz_pct": 61.34,
+            "ci95": [
+              52.37,
+              69.61
+            ]
+          },
+          "Jev_Clean": {
+            "n": 105,
+            "bugs_k": 66,
+            "szz_pct": 62.86,
+            "ci95": [
+              53.31,
+              71.49
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 2287,
+            "bugs_k": 1260,
+            "szz_pct": 55.09,
+            "ci95": [
+              53.05,
+              57.12
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 5,
+          "treat_k": 73,
+          "treat_n": 119,
+          "treat_pct": 61.34,
+          "ctrl_k": 66,
+          "ctrl_n": 105,
+          "ctrl_pct": 62.86,
+          "or_mh": 2.6981,
+          "ci95_low": 1.1172,
+          "ci95_high": 6.5159,
+          "cmh_chi2": 3.9868,
+          "p_value": 0.045858932551086126
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 5,
+          "treat_k": 139,
+          "treat_n": 224,
+          "treat_pct": 62.05,
+          "ctrl_k": 591,
+          "ctrl_n": 935,
+          "ctrl_pct": 63.21,
+          "or_mh": 1.4888,
+          "ci95_low": 1.0518,
+          "ci95_high": 2.1073,
+          "cmh_chi2": 4.652,
+          "p_value": 0.031017680402728936
+        },
+        "crude_flagged_vs_clean_fisher_p": 0.8904336485662474,
+        "exact_fisher_power_pct": 4.65,
+        "cohens_h_required_80pct": 0.3751,
+        "asymptotic_mde_80_down_pp": -18.6,
+        "asymptotic_mde_80_up_pp": 16.81,
+        "exact_fisher_mde_80_down_pp": -18.99,
+        "exact_fisher_mde_80_up_pp": 17.22,
+        "mh_flagged_vs_clean_bh_q": 0.19182165791485872
+      },
+      "active_repo_horizon_14d_cold": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 46,
+            "bugs_k": 14,
+            "szz_pct": 30.43,
+            "ci95": [
+              19.08,
+              44.81
+            ]
+          },
+          "Jev_Clean": {
+            "n": 73,
+            "bugs_k": 46,
+            "szz_pct": 63.01,
+            "ci95": [
+              51.55,
+              73.18
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 978,
+            "bugs_k": 297,
+            "szz_pct": 30.37,
+            "ci95": [
+              27.57,
+              33.32
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 4,
+          "treat_k": 11,
+          "treat_n": 40,
+          "treat_pct": 27.5,
+          "ctrl_k": 46,
+          "ctrl_n": 73,
+          "ctrl_pct": 63.01,
+          "or_mh": 1.566,
+          "ci95_low": 0.3904,
+          "ci95_high": 6.2823,
+          "cmh_chi2": 0.0861,
+          "p_value": 0.7691325574527988
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 5,
+          "treat_k": 60,
+          "treat_n": 119,
+          "treat_pct": 50.42,
+          "ctrl_k": 165,
+          "ctrl_n": 373,
+          "ctrl_pct": 44.24,
+          "or_mh": 1.5539,
+          "ci95_low": 0.95,
+          "ci95_high": 2.5418,
+          "cmh_chi2": 2.6711,
+          "p_value": 0.10218838289066196
+        },
+        "crude_flagged_vs_clean_fisher_p": 0.0006825026734646519,
+        "exact_fisher_power_pct": 92.9,
+        "cohens_h_required_80pct": 0.5274,
+        "asymptotic_mde_80_down_pp": -26.07,
+        "asymptotic_mde_80_up_pp": 22.53,
+        "exact_fisher_mde_80_down_pp": -27.02,
+        "exact_fisher_mde_80_up_pp": 23.46,
+        "mh_flagged_vs_clean_bh_q": 0.9669808236636545
+      },
+      "active_repo_horizon_30d_all": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 14,
+            "bugs_k": 12,
+            "szz_pct": 85.71,
+            "ci95": [
+              60.06,
+              95.99
+            ]
+          },
+          "Jev_Clean": {
+            "n": 61,
+            "bugs_k": 45,
+            "szz_pct": 73.77,
+            "ci95": [
+              61.56,
+              83.16
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 1584,
+            "bugs_k": 1069,
+            "szz_pct": 67.49,
+            "ci95": [
+              65.14,
+              69.75
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 2,
+          "treat_k": 12,
+          "treat_n": 14,
+          "treat_pct": 85.71,
+          "ctrl_k": 45,
+          "ctrl_n": 61,
+          "ctrl_pct": 73.77,
+          "or_mh": 1.8329,
+          "ci95_low": 0.2416,
+          "ci95_high": 13.9036,
+          "cmh_chi2": 0.0174,
+          "p_value": 0.8951302805773776
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 2,
+          "treat_k": 57,
+          "treat_n": 75,
+          "treat_pct": 76.0,
+          "ctrl_k": 130,
+          "ctrl_n": 185,
+          "ctrl_pct": 70.27,
+          "or_mh": 1.3487,
+          "ci95_low": 0.727,
+          "ci95_high": 2.5021,
+          "cmh_chi2": 0.6317,
+          "p_value": 0.4267471882894539
+        },
+        "crude_flagged_vs_clean_fisher_p": 0.49577252052095067,
+        "exact_fisher_power_pct": 7.32,
+        "cohens_h_required_80pct": 0.8302,
+        "asymptotic_mde_80_down_pp": -40.2,
+        "asymptotic_mde_80_up_pp": 24.73,
+        "exact_fisher_mde_80_down_pp": -42.18,
+        "exact_fisher_mde_80_up_pp": null,
+        "mh_flagged_vs_clean_bh_q": 0.9669808236636545
+      },
+      "active_repo_horizon_30d_cold": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 4,
+            "bugs_k": 3,
+            "szz_pct": 75.0,
+            "ci95": [
+              30.06,
+              95.44
+            ]
+          },
+          "Jev_Clean": {
+            "n": 54,
+            "bugs_k": 41,
+            "szz_pct": 75.93,
+            "ci95": [
+              63.05,
+              85.36
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 702,
+            "bugs_k": 304,
+            "szz_pct": 43.3,
+            "ci95": [
+              39.69,
+              47.0
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 1,
+          "treat_k": 3,
+          "treat_n": 4,
+          "treat_pct": 75.0,
+          "ctrl_k": 41,
+          "ctrl_n": 54,
+          "ctrl_pct": 75.93,
+          "or_mh": 0.9512,
+          "ci95_low": 0.0909,
+          "ci95_high": 9.95,
+          "cmh_chi2": 0.0017,
+          "p_value": 0.9669808236636545
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 1,
+          "treat_k": 44,
+          "treat_n": 58,
+          "treat_pct": 75.86,
+          "ctrl_k": 109,
+          "ctrl_n": 154,
+          "ctrl_pct": 70.78,
+          "or_mh": 1.2975,
+          "ci95_low": 0.6479,
+          "ci95_high": 2.5985,
+          "cmh_chi2": 0.3169,
+          "p_value": 0.573464897951248
+        },
+        "crude_flagged_vs_clean_fisher_p": 1.0,
+        "exact_fisher_power_pct": 2.52,
+        "cohens_h_required_80pct": 1.4517,
+        "asymptotic_mde_80_down_pp": -65.3,
+        "asymptotic_mde_80_up_pp": null,
+        "exact_fisher_mde_80_down_pp": -66.58,
+        "exact_fisher_mde_80_up_pp": null,
+        "mh_flagged_vs_clean_bh_q": 0.9669808236636545
+      },
+      "snapshot_horizon_14d_all": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 205,
+            "bugs_k": 75,
+            "szz_pct": 36.59,
+            "ci95": [
+              30.29,
+              43.37
+            ]
+          },
+          "Jev_Clean": {
+            "n": 153,
+            "bugs_k": 70,
+            "szz_pct": 45.75,
+            "ci95": [
+              38.06,
+              53.65
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 2319,
+            "bugs_k": 1268,
+            "szz_pct": 54.68,
+            "ci95": [
+              52.65,
+              56.7
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 7,
+          "treat_k": 75,
+          "treat_n": 202,
+          "treat_pct": 37.13,
+          "ctrl_k": 70,
+          "ctrl_n": 153,
+          "ctrl_pct": 45.75,
+          "or_mh": 2.5029,
+          "ci95_low": 1.1059,
+          "ci95_high": 5.6647,
+          "cmh_chi2": 3.9115,
+          "p_value": 0.04795541447871468
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 6,
+          "treat_k": 145,
+          "treat_n": 353,
+          "treat_pct": 41.08,
+          "ctrl_k": 594,
+          "ctrl_n": 961,
+          "ctrl_pct": 61.81,
+          "or_mh": 1.5226,
+          "ci95_low": 1.0875,
+          "ci95_high": 2.132,
+          "cmh_chi2": 5.6183,
+          "p_value": 0.017773880177217632
+        },
+        "crude_flagged_vs_clean_fisher_p": 0.0830859323319702,
+        "exact_fisher_power_pct": 39.51,
+        "cohens_h_required_80pct": 0.2993,
+        "asymptotic_mde_80_down_pp": -14.5,
+        "asymptotic_mde_80_up_pp": 14.88,
+        "exact_fisher_mde_80_down_pp": -14.67,
+        "exact_fisher_mde_80_up_pp": 15.32,
+        "mh_flagged_vs_clean_bh_q": 0.19182165791485872
+      },
+      "snapshot_horizon_14d_cold": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 124,
+            "bugs_k": 15,
+            "szz_pct": 12.1,
+            "ci95": [
+              7.47,
+              19.0
+            ]
+          },
+          "Jev_Clean": {
+            "n": 120,
+            "bugs_k": 50,
+            "szz_pct": 41.67,
+            "ci95": [
+              33.24,
+              50.61
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 991,
+            "bugs_k": 299,
+            "szz_pct": 30.17,
+            "ci95": [
+              27.39,
+              33.1
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 5,
+          "treat_k": 12,
+          "treat_n": 115,
+          "treat_pct": 10.43,
+          "ctrl_k": 50,
+          "ctrl_n": 120,
+          "ctrl_pct": 41.67,
+          "or_mh": 1.6505,
+          "ci95_low": 0.491,
+          "ci95_high": 5.5481,
+          "cmh_chi2": 0.2591,
+          "p_value": 0.6107155648444693
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 6,
+          "treat_k": 65,
+          "treat_n": 241,
+          "treat_pct": 26.97,
+          "ctrl_k": 166,
+          "ctrl_n": 385,
+          "ctrl_pct": 43.12,
+          "or_mh": 1.6456,
+          "ci95_low": 1.0084,
+          "ci95_high": 2.6855,
+          "cmh_chi2": 3.5073,
+          "p_value": 0.06109860947855092
+        },
+        "crude_flagged_vs_clean_fisher_p": 2.3326773301558435e-07,
+        "exact_fisher_power_pct": 99.96,
+        "cohens_h_required_80pct": 0.3588,
+        "asymptotic_mde_80_down_pp": -16.78,
+        "asymptotic_mde_80_up_pp": 17.84,
+        "exact_fisher_mde_80_down_pp": -17.03,
+        "exact_fisher_mde_80_up_pp": 18.53,
+        "mh_flagged_vs_clean_bh_q": 0.9669808236636545
+      },
+      "snapshot_horizon_30d_all": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 127,
+            "bugs_k": 22,
+            "szz_pct": 17.32,
+            "ci95": [
+              11.73,
+              24.84
+            ]
+          },
+          "Jev_Clean": {
+            "n": 111,
+            "bugs_k": 52,
+            "szz_pct": 46.85,
+            "ci95": [
+              37.83,
+              56.08
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 1638,
+            "bugs_k": 1079,
+            "szz_pct": 65.87,
+            "ci95": [
+              63.54,
+              68.13
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 4,
+          "treat_k": 17,
+          "treat_n": 115,
+          "treat_pct": 14.78,
+          "ctrl_k": 52,
+          "ctrl_n": 110,
+          "ctrl_pct": 47.27,
+          "or_mh": 2.2336,
+          "ci95_low": 0.5352,
+          "ci95_high": 9.3213,
+          "cmh_chi2": 0.5385,
+          "p_value": 0.46304306184983
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 5,
+          "treat_k": 74,
+          "treat_n": 234,
+          "treat_pct": 31.62,
+          "ctrl_k": 279,
+          "ctrl_n": 415,
+          "ctrl_pct": 67.23,
+          "or_mh": 1.1074,
+          "ci95_low": 0.6493,
+          "ci95_high": 1.8886,
+          "cmh_chi2": 0.0581,
+          "p_value": 0.8094738804462117
+        },
+        "crude_flagged_vs_clean_fisher_p": 1.3226914585862506e-06,
+        "exact_fisher_power_pct": 99.86,
+        "cohens_h_required_80pct": 0.364,
+        "asymptotic_mde_80_down_pp": -17.56,
+        "asymptotic_mde_80_up_pp": 17.97,
+        "exact_fisher_mde_80_down_pp": -17.91,
+        "exact_fisher_mde_80_up_pp": 18.38,
+        "mh_flagged_vs_clean_bh_q": 0.9669808236636545
+      },
+      "snapshot_horizon_30d_cold": {
+        "arms": {
+          "Jev_Flagged": {
+            "n": 106,
+            "bugs_k": 7,
+            "szz_pct": 6.6,
+            "ci95": [
+              3.24,
+              13.01
+            ]
+          },
+          "Jev_Clean": {
+            "n": 99,
+            "bugs_k": 46,
+            "szz_pct": 46.46,
+            "ci95": [
+              36.96,
+              56.24
+            ]
+          },
+          "No_Jev_Control": {
+            "n": 744,
+            "bugs_k": 306,
+            "szz_pct": 41.13,
+            "ci95": [
+              37.65,
+              44.7
+            ]
+          }
+        },
+        "mh_flagged_vs_clean": {
+          "matched_strata": 3,
+          "treat_k": 4,
+          "treat_n": 99,
+          "treat_pct": 4.04,
+          "ctrl_k": 46,
+          "ctrl_n": 99,
+          "ctrl_pct": 46.46,
+          "or_mh": 1.2756,
+          "ci95_low": 0.2287,
+          "ci95_high": 7.1156,
+          "cmh_chi2": 0.0813,
+          "p_value": 0.7756021813889181
+        },
+        "mh_jev_any_vs_no_jev": {
+          "matched_strata": 4,
+          "treat_k": 53,
+          "treat_n": 203,
+          "treat_pct": 26.11,
+          "ctrl_k": 131,
+          "ctrl_n": 236,
+          "ctrl_pct": 55.51,
+          "or_mh": 1.3349,
+          "ci95_low": 0.7057,
+          "ci95_high": 2.5249,
+          "cmh_chi2": 0.5338,
+          "p_value": 0.46502403324953767
+        },
+        "crude_flagged_vs_clean_fisher_p": 2.7791542916325744e-11,
+        "exact_fisher_power_pct": 100.0,
+        "cohens_h_required_80pct": 0.3916,
+        "asymptotic_mde_80_down_pp": -18.77,
+        "asymptotic_mde_80_up_pp": 19.3,
+        "exact_fisher_mde_80_down_pp": -19.25,
+        "exact_fisher_mde_80_up_pp": 19.89,
+        "mh_flagged_vs_clean_bh_q": 0.9669808236636545
+      }
+    },
+    "per_repo_maturity": [
+      {
+        "repo_full_name": "Levidavidspublic/tempo-rhythm",
+        "repo_max_commit_utc": "2026-11-28T17:28:47+00:00",
+        "jev_merged_linked": 7,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 0,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "Shahrukh-cyber/jev-pr-reviewer",
+        "repo_max_commit_utc": "2026-09-24T07:20:36+00:00",
+        "jev_merged_linked": 1,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 1,
+        "snapshot_30d_n": 1,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "Tgenz1213/ArchGuard",
+        "repo_max_commit_utc": "2026-11-25T14:00:30+00:00",
+        "jev_merged_linked": 23,
+        "active_14d_n": 17,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 22,
+        "snapshot_30d_n": 9,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "craftmilldev/loopway",
+        "repo_max_commit_utc": "2026-11-25T14:52:39+00:00",
+        "jev_merged_linked": 88,
+        "active_14d_n": 88,
+        "active_30d_n": 67,
+        "snapshot_14d_n": 88,
+        "snapshot_30d_n": 76,
+        "active_30d_cold_n": 58
+      },
+      {
+        "repo_full_name": "craftmilldev/sesh",
+        "repo_max_commit_utc": "2026-11-02T04:00:04+00:00",
+        "jev_merged_linked": 52,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 52,
+        "snapshot_30d_n": 46,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "craftmilldev/sfml",
+        "repo_max_commit_utc": "2026-11-02T03:59:26+00:00",
+        "jev_merged_linked": 2,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 2,
+        "snapshot_30d_n": 1,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "fabiankaegy/pr-risk",
+        "repo_max_commit_utc": "2026-10-08T21:15:11+00:00",
+        "jev_merged_linked": 2,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 2,
+        "snapshot_30d_n": 2,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "getsentry/sentry",
+        "repo_max_commit_utc": "2026-11-27T23:26:09+00:00",
+        "jev_merged_linked": 120,
+        "active_14d_n": 73,
+        "active_30d_n": 8,
+        "snapshot_14d_n": 73,
+        "snapshot_30d_n": 9,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "getsentry/sentry-php",
+        "repo_max_commit_utc": "2026-11-28T17:21:01+00:00",
+        "jev_merged_linked": 1,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 0,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "jaubut/claude-companion",
+        "repo_max_commit_utc": "2026-11-29T00:07:02+00:00",
+        "jev_merged_linked": 41,
+        "active_14d_n": 24,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 24,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "marcusbandit/Anibeam",
+        "repo_max_commit_utc": "2026-11-28T22:14:47+00:00",
+        "jev_merged_linked": 2,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 0,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "marufeuille/xteink-read-later",
+        "repo_max_commit_utc": "2026-10-06T03:22:27+00:00",
+        "jev_merged_linked": 94,
+        "active_14d_n": 22,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 94,
+        "snapshot_30d_n": 94,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "mirrorstack-ai/mirrorstack-cli",
+        "repo_max_commit_utc": "2026-11-28T10:27:03+00:00",
+        "jev_merged_linked": 4,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 0,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "rymanacevedo/SCC",
+        "repo_max_commit_utc": "2026-11-27T19:54:36+00:00",
+        "jev_merged_linked": 1,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 0,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      },
+      {
+        "repo_full_name": "verJSON/.github",
+        "repo_max_commit_utc": "2026-11-28T22:44:58+00:00",
+        "jev_merged_linked": 1,
+        "active_14d_n": 0,
+        "active_30d_n": 0,
+        "snapshot_14d_n": 0,
+        "snapshot_30d_n": 0,
+        "active_30d_cold_n": 0
+      }
+    ],
+    "nov24_p18_vs_nov28_p19c_comparison": [
+      {
+        "horizon": "active_repo_horizon_14d_all",
+        "nov24_jev_flagged_n": 111,
+        "nov24_jev_clean_n": 92,
+        "nov24_jev_total_n": 203,
+        "nov28_jev_flagged_n": 119,
+        "nov28_jev_clean_n": 105,
+        "nov28_jev_total_n": 224,
+        "delta_jev_total_n": 21,
+        "nov28_mh_flagged_vs_clean_or": 2.6981,
+        "nov28_mh_flagged_vs_clean_p": 0.045858932551086126,
+        "nov28_exact_fisher_power_pct": 4.65
+      },
+      {
+        "horizon": "active_repo_horizon_14d_cold",
+        "nov24_jev_flagged_n": 45,
+        "nov24_jev_clean_n": 68,
+        "nov24_jev_total_n": 113,
+        "nov28_jev_flagged_n": 46,
+        "nov28_jev_clean_n": 73,
+        "nov28_jev_total_n": 119,
+        "delta_jev_total_n": 6,
+        "nov28_mh_flagged_vs_clean_or": 1.566,
+        "nov28_mh_flagged_vs_clean_p": 0.7691325574527988,
+        "nov28_exact_fisher_power_pct": 92.9
+      },
+      {
+        "horizon": "active_repo_horizon_30d_all",
+        "nov24_jev_flagged_n": 1,
+        "nov24_jev_clean_n": 1,
+        "nov24_jev_total_n": 2,
+        "nov28_jev_flagged_n": 14,
+        "nov28_jev_clean_n": 61,
+        "nov28_jev_total_n": 75,
+        "delta_jev_total_n": 73,
+        "nov28_mh_flagged_vs_clean_or": 1.8329,
+        "nov28_mh_flagged_vs_clean_p": 0.8951302805773776,
+        "nov28_exact_fisher_power_pct": 7.32
+      },
+      {
+        "horizon": "active_repo_horizon_30d_cold",
+        "nov24_jev_flagged_n": 0,
+        "nov24_jev_clean_n": 0,
+        "nov24_jev_total_n": 0,
+        "nov28_jev_flagged_n": 4,
+        "nov28_jev_clean_n": 54,
+        "nov28_jev_total_n": 58,
+        "delta_jev_total_n": 58,
+        "nov28_mh_flagged_vs_clean_or": 0.9512,
+        "nov28_mh_flagged_vs_clean_p": 0.9669808236636545,
+        "nov28_exact_fisher_power_pct": 2.52
+      },
+      {
+        "horizon": "snapshot_horizon_30d_all",
+        "nov24_jev_flagged_n": 104,
+        "nov24_jev_clean_n": 77,
+        "nov24_jev_total_n": 181,
+        "nov28_jev_flagged_n": 127,
+        "nov28_jev_clean_n": 111,
+        "nov28_jev_total_n": 238,
+        "delta_jev_total_n": 57,
+        "nov28_mh_flagged_vs_clean_or": 2.2336,
+        "nov28_mh_flagged_vs_clean_p": 0.46304306184983,
+        "nov28_exact_fisher_power_pct": 99.86
+      },
+      {
+        "horizon": "snapshot_horizon_30d_cold",
+        "nov24_jev_flagged_n": 98,
+        "nov24_jev_clean_n": 75,
+        "nov24_jev_total_n": 173,
+        "nov28_jev_flagged_n": 106,
+        "nov28_jev_clean_n": 99,
+        "nov28_jev_total_n": 205,
+        "delta_jev_total_n": 32,
+        "nov28_mh_flagged_vs_clean_or": 1.2756,
+        "nov28_mh_flagged_vs_clean_p": 0.7756021813889181,
+        "nov28_exact_fisher_power_pct": 100.0
+      }
+    ]
+  }
+}

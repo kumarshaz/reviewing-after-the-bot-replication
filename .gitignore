@@ -1,0 +1,28 @@
+# Python environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Execution logs & transient archives
+*.stdout.log
+*.log
+replication/logs/runs/
+replication/results/archive/
+
+# Raw upstream corpora & bare-git clones (re-hydrated via replication/scripts/00_fetch_datasets.py)
+scratch/
+data/raw/
+
+# Built distribution archives (uploaded to Zenodo)
+dist/
+*.zip

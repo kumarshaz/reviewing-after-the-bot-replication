@@ -1,0 +1,46 @@
+{
+  "title": "Replication Package and Empirical Dataset: Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-11-28",
+  "license": "apache-2.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Kumar, Shashi Nath",
+      "orcid": "0009-0001-2864-4241"
+    }
+  ],
+  "description": "<p>Open-science replication package and high-citation companion SZZ, line-level <code>git blame</code>, and review-order enrichment dataset accompanying the working paper <em>Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects</em>.</p><p><strong>Empirical Scope (Zero Synthetic Data):</strong> <code>51,436</code> distinct primary pull requests (<code>51,440</code> tool-PR evaluations across <code>40,158</code> curated <code>AIDev</code> PRs, <code>10,147</code> Nov-28 <code>TypeSafe Jev</code> PRs across <code>218</code> repos, and <code>1,135</code> <code>CodeReviewBench</code> evaluations across <code>1,131</code> distinct URLs plus <code>150</code> human expert audits). Bare-git post-merge ground truth spans <code>1,066 / 1,171</code> (<code>91.03%</code>) accessible reviewed <code>AIDev</code> bare-git clones (<code>14,346</code>-row SZZ census ledger, <code>9,316</code> linked merged PRs, <code>9,257</code> uncensored-30d PRs, <code>4,945</code> calendar-eligible curated PRs across <code>981</code> repos, and <code>9,197</code> 5-arm regression PRs across <code>815</code> repos), a <code>1,117</code>-PR deterministic line-level <code>git blame</code> ground-truth ledger (<code>980</code> verifiable review-arm + <code>605</code> arrival-order PRs with formal TOST <code>&plusmn;15 pp</code> <code>p &le; 0.0225</code> and <code>&plusmn;10 pp</code> <code>p &le; 0.0361</code> equivalence), <code>58 / 72</code> SAST bare-git clones (<code>139</code> SAST vs. <code>510</code> same-repo controls), and <code>33</code> Nov-28 <code>TypeSafe Jev</code> bare-git clones (<code>4,058</code>-row SZZ ledger, <code>75</code> active-30d Jev PRs).</p><p><strong>High-Citation Companion Deliverables:</strong> Exports <code>27</code> SHA-256 checksummed JSON, Markdown, and derived CSV enrichment ledgers keyed by <code>(repo_full_name, pr_number, merge_commit_sha, fix_commit_sha)</code> without redistributing raw upstream parquets, alongside standalone Python analysis pipelines, zero-API dataset hydration scripts, and a 1-command offline verification harness (<code>python3 replication/run_replication.py</code>). Dual-licensed: Apache-2.0 for code; CC-BY-4.0 for derived CSV/JSON datasets, figures, and manuscript.</p>",
+  "keywords": [
+    "AI code review",
+    "review-order anchoring",
+    "automation bias",
+    "pull request governance",
+    "SZZ defect attribution",
+    "git blame calibration",
+    "Simpson's paradox",
+    "static security analysis",
+    "typed decision models",
+    "AIDev",
+    "empirical software engineering",
+    "open science replication package"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24452362",
+      "relation": "isRelatedTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7742641",
+      "relation": "isRelatedTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/kumarshaz/reviewing-after-the-bot-replication",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

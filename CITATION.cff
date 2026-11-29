@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "Replication Package and Empirical Dataset: Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects"
+message: "If you use this AIDev review-order, SZZ census, line-level git blame ground-truth ledger, or verification suite, please cite this dataset and its accompanying working paper."
+type: dataset
+version: "1.0.0"
+date-released: "2026-11-28"
+doi: "10.5281/zenodo.24641064"
+license: Apache-2.0
+repository-code: "https://github.com/kumarshaz/reviewing-after-the-bot-replication"
+authors:
+  - family-names: "Kumar"
+    given-names: "Shashi Nath"
+    orcid: "https://orcid.org/0009-0001-2864-4241"
+preferred-citation:
+  type: article
+  title: "Reviewing After the Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without Reducing Escaped Defects"
+  authors:
+    - family-names: "Kumar"
+      given-names: "Shashi Nath"
+      orcid: "https://orcid.org/0009-0001-2864-4241"
+  year: 2026
+  institution:
+    name: "Independent Researcher"
+  notes: "SSRN Working Paper; Zenodo Dataset DOI: 10.5281/zenodo.24641064; Companion practitioner study: Zenodo 10.5281/zenodo.24452362 (SSRN Abstract ID 7742641)"
+keywords:
+  - "AI code review"
+  - "review-order anchoring"
+  - "automation bias"
+  - "SZZ defect attribution"
+  - "git blame calibration"
+  - "Simpson's paradox"
+  - "static analysis"
+  - "typed decision models"
+  - "empirical software engineering"
+  - "replication package"
+abstract: >-
+  Open-science replication package and companion AIDev SZZ, line-level git
+  blame, and review-order enrichment dataset accompanying "Reviewing After the
+  Bot: How AI-First Pull-Request Feedback Suppresses Human Scrutiny Without
+  Reducing Escaped Defects." Grounded strictly in 51,436 distinct primary pull
+  requests (40,158 AIDev, 10,147 Nov-28 TypeSafe Jev across 218 repos, and
+  1,135 CodeReviewBench evaluations across 1,131 distinct URLs), 1,066 / 1,171
+  accessible reviewed AIDev bare-git clones (14,346-row SZZ census ledger,
+  4,945 calendar-eligible curated PRs across 981 repos, and 9,197 5-arm
+  regression PRs across 815 repos), 1,117 PRs audited via bounded line-level
+  git blame with formal TOST equivalence, 58/72 SAST clones, and 33 Nov-28
+  TypeSafe Jev clones (4,058-row SZZ ledger). Contains 27 SHA-256 checksummed
+  artifacts, standalone Python pipelines, and a 1-command offline verification
+  suite with zero synthetic data.

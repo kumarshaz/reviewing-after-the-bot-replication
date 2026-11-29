@@ -1,0 +1,2392 @@
+{
+  "generated_at_utc": "2026-11-25T02:26:25.711561+00:00",
+  "scope_contract": "Track 1 ONLY — RII_r Baseline Ablation, Honest Deduplicated Corpus Utilization Audit, & TypeSafe Jev Post-Hoc Power Verification",
+  "log_file": "verbose_p18c_track1_rii_and_corpus_ablation_20261125_022455.log",
+  "audit_a_rii_ablation": {
+    "active_repos_count": 1138,
+    "total_repos_in_calibration_csv": 2807,
+    "positive_total_incidents_repos": 394,
+    "positive_defect_incidents_repos": 149,
+    "bare_git_szz_overlap_all_repos": 232,
+    "bare_git_szz_overlap_cold_repos": 219,
+    "bare_git_szz_overlap_3plus_prs_repos": 193,
+    "candidates": [
+      {
+        "model_id": "B1_log_agent_prs",
+        "formula_description": "log10(1 + agent_prs)",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.384,
+        "p_total_incidents": 2.7728897098860626e-41,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.384,
+          "r_12": 0.5802,
+          "delta_rho": 0.0006,
+          "z_stat": 0.023,
+          "p_value": 0.9814013637835606
+        },
+        "rho_incidents_per_pr": 0.2604,
+        "p_incidents_per_pr": 4.270952448063838e-19,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.2604,
+          "r_12": 0.5802,
+          "delta_rho": 0.0415,
+          "z_stat": 1.604,
+          "p_value": 0.10877451180523723
+        },
+        "rho_defects_per_pr": 0.3073,
+        "p_defects_per_pr": 2.575231251996268e-26,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.3073,
+          "r_12": 0.5802,
+          "delta_rho": -0.0165,
+          "z_stat": -0.643,
+          "p_value": 0.5205094449727825
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.1317,
+        "p_szz30_all": 0.0450590503701747,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.1317,
+          "r_12": 0.7087,
+          "delta_rho": 0.1344,
+          "z_stat": 2.727,
+          "p_value": 0.0064004771404251315
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.0967,
+        "p_szz30_cold": 0.15370342596499753,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.0967,
+          "r_12": 0.7064,
+          "delta_rho": 0.1329,
+          "z_stat": 2.589,
+          "p_value": 0.009624414039946405
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.1529,
+        "p_szz30_3plus_prs_sensitivity": 0.03374581504266387,
+        "auc_any_instability": 0.7123,
+        "auc_any_instability_ci95_low": 0.6803,
+        "auc_any_instability_ci95_high": 0.7444,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.7123,
+          "diff": 0.011,
+          "z_stat": 0.739,
+          "p_value": 0.46005573955832646
+        },
+        "auc_any_defect": 0.78,
+        "auc_any_defect_ci95_low": 0.7366,
+        "auc_any_defect_ci95_high": 0.8234,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.78,
+          "diff": -0.0189,
+          "z_stat": -1.115,
+          "p_value": 0.26471913810042524
+        },
+        "cv5_r2_log1p_tot_inc": 0.1906,
+        "cv5_r2_szz30_all": -0.0081,
+        "cv5_r2_szz30_cold": -0.0053,
+        "cv5_logloss_any_instability": 0.5823,
+        "cv5_logloss_any_defect": 0.3202,
+        "cv5_auc_any_instability": 0.7071,
+        "cv5_auc_any_defect": 0.7731,
+        "q1_any_instability_pct": 19.37,
+        "q4_any_instability_pct": 61.62,
+        "q1_mean_defect_incidents": 0.0493,
+        "q4_mean_defect_incidents": 1.0563,
+        "q4_q1_mean_defect_ratio": 21.43
+      },
+      {
+        "model_id": "B2_sqrt_mean_commits",
+        "formula_description": "sqrt(mean_commits)",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.2147,
+        "p_total_incidents": 2.483070015435261e-13,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.2147,
+          "r_12": 0.8067,
+          "delta_rho": 0.1699,
+          "z_stat": 9.695,
+          "p_value": 0.0
+        },
+        "rho_incidents_per_pr": 0.2071,
+        "p_incidents_per_pr": 1.7186900057244346e-12,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.2071,
+          "r_12": 0.8067,
+          "delta_rho": 0.0948,
+          "z_stat": 5.328,
+          "p_value": 9.906684361737916e-08
+        },
+        "rho_defects_per_pr": 0.1123,
+        "p_defects_per_pr": 0.000146613347592406,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.1123,
+          "r_12": 0.8067,
+          "delta_rho": 0.1785,
+          "z_stat": 9.89,
+          "p_value": 0.0
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2412,
+        "p_szz30_all": 0.00020759427189607878,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.2412,
+          "r_12": 0.693,
+          "delta_rho": 0.0249,
+          "z_stat": 0.499,
+          "p_value": 0.6176134311786099
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2016,
+        "p_szz30_cold": 0.0027290292825657937,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.2016,
+          "r_12": 0.7084,
+          "delta_rho": 0.0281,
+          "z_stat": 0.556,
+          "p_value": 0.5785069427929905
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.2544,
+        "p_szz30_3plus_prs_sensitivity": 0.000356806541969455,
+        "auc_any_instability": 0.6311,
+        "auc_any_instability_ci95_low": 0.5986,
+        "auc_any_instability_ci95_high": 0.6635,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.6311,
+          "diff": 0.0922,
+          "z_stat": 8.168,
+          "p_value": 4.440892098500626e-16
+        },
+        "auc_any_defect": 0.5963,
+        "auc_any_defect_ci95_low": 0.5535,
+        "auc_any_defect_ci95_high": 0.6391,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.5963,
+          "diff": 0.1648,
+          "z_stat": 10.124,
+          "p_value": 0.0
+        },
+        "cv5_r2_log1p_tot_inc": 0.0156,
+        "cv5_r2_szz30_all": 0.0419,
+        "cv5_r2_szz30_cold": 0.0408,
+        "cv5_logloss_any_instability": 0.6334,
+        "cv5_logloss_any_defect": 0.3862,
+        "cv5_auc_any_instability": 0.6176,
+        "cv5_auc_any_defect": 0.5846,
+        "q1_any_instability_pct": 17.96,
+        "q4_any_instability_pct": 40.85,
+        "q1_mean_defect_incidents": 0.1937,
+        "q4_mean_defect_incidents": 0.3592,
+        "q4_q1_mean_defect_ratio": 1.85
+      },
+      {
+        "model_id": "B3_non_codex_share",
+        "formula_description": "non_codex_share",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.1018,
+        "p_total_incidents": 0.000581805491883123,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.1018,
+          "r_12": 0.6083,
+          "delta_rho": 0.2827,
+          "z_stat": 11.169,
+          "p_value": 0.0
+        },
+        "rho_incidents_per_pr": 0.1087,
+        "p_incidents_per_pr": 0.00023754314724665906,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.1087,
+          "r_12": 0.6083,
+          "delta_rho": 0.1931,
+          "z_stat": 7.544,
+          "p_value": 4.551914400963142e-14
+        },
+        "rho_defects_per_pr": 0.0959,
+        "p_defects_per_pr": 0.0012002601172548231,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.0959,
+          "r_12": 0.6083,
+          "delta_rho": 0.1949,
+          "z_stat": 7.59,
+          "p_value": 3.197442310920451e-14
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.1769,
+        "p_szz30_all": 0.0069051775571453014,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.1769,
+          "r_12": 0.4993,
+          "delta_rho": 0.0892,
+          "z_stat": 1.392,
+          "p_value": 0.1637748938669774
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.1905,
+        "p_szz30_cold": 0.004668784791037167,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.1905,
+          "r_12": 0.4828,
+          "delta_rho": 0.0392,
+          "z_stat": 0.582,
+          "p_value": 0.5604208195931437
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.2118,
+        "p_szz30_3plus_prs_sensitivity": 0.0031058466523534423,
+        "auc_any_instability": 0.5635,
+        "auc_any_instability_ci95_low": 0.5326,
+        "auc_any_instability_ci95_high": 0.5943,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.5635,
+          "diff": 0.1598,
+          "z_stat": 10.756,
+          "p_value": 0.0
+        },
+        "auc_any_defect": 0.5695,
+        "auc_any_defect_ci95_low": 0.5296,
+        "auc_any_defect_ci95_high": 0.6095,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.5695,
+          "diff": 0.1916,
+          "z_stat": 8.101,
+          "p_value": 4.440892098500626e-16
+        },
+        "cv5_r2_log1p_tot_inc": 0.0011,
+        "cv5_r2_szz30_all": 0.0161,
+        "cv5_r2_szz30_cold": 0.0378,
+        "cv5_logloss_any_instability": 0.6402,
+        "cv5_logloss_any_defect": 0.384,
+        "cv5_auc_any_instability": 0.5374,
+        "cv5_auc_any_defect": 0.5458,
+        "q1_any_instability_pct": 23.59,
+        "q4_any_instability_pct": 37.68,
+        "q1_mean_defect_incidents": 0.0951,
+        "q4_mean_defect_incidents": 0.3169,
+        "q4_q1_mean_defect_ratio": 3.33
+      },
+      {
+        "model_id": "B4_product_w0",
+        "formula_description": "log10(1 + agent_prs) * sqrt(mean_commits)  [w = 0.00]",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.4124,
+        "p_total_incidents": 6.05827969859049e-48,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.4124,
+          "r_12": 0.9559,
+          "delta_rho": -0.0278,
+          "z_stat": -3.447,
+          "p_value": 0.0005668281413853116
+        },
+        "rho_incidents_per_pr": 0.3154,
+        "p_incidents_per_pr": 1.050424508388129e-27,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.3154,
+          "r_12": 0.9559,
+          "delta_rho": -0.0135,
+          "z_stat": -1.615,
+          "p_value": 0.10634588353095298
+        },
+        "rho_defects_per_pr": 0.2973,
+        "p_defects_per_pr": 1.1872450999420822e-24,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.2973,
+          "r_12": 0.9559,
+          "delta_rho": -0.0065,
+          "z_stat": -0.767,
+          "p_value": 0.44327236230178513
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.254,
+        "p_szz30_all": 9.128024235159746e-05,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.254,
+          "r_12": 0.9511,
+          "delta_rho": 0.0121,
+          "z_stat": 0.606,
+          "p_value": 0.5444101351372272
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2074,
+        "p_szz30_cold": 0.0020378129711199457,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.2074,
+          "r_12": 0.9514,
+          "delta_rho": 0.0223,
+          "z_stat": 1.078,
+          "p_value": 0.2812091728615005
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.2885,
+        "p_szz30_3plus_prs_sensitivity": 4.7339399591501484e-05,
+        "auc_any_instability": 0.7357,
+        "auc_any_instability_ci95_low": 0.705,
+        "auc_any_instability_ci95_high": 0.7664,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.7357,
+          "diff": -0.0124,
+          "z_stat": -2.428,
+          "p_value": 0.015201235611167485
+        },
+        "auc_any_defect": 0.77,
+        "auc_any_defect_ci95_low": 0.7258,
+        "auc_any_defect_ci95_high": 0.8141,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.77,
+          "diff": -0.0089,
+          "z_stat": -1.264,
+          "p_value": 0.20627386080280186
+        },
+        "cv5_r2_log1p_tot_inc": 0.2023,
+        "cv5_r2_szz30_all": 0.0225,
+        "cv5_r2_szz30_cold": 0.0014,
+        "cv5_logloss_any_instability": 0.5625,
+        "cv5_logloss_any_defect": 0.3235,
+        "cv5_auc_any_instability": 0.7319,
+        "cv5_auc_any_defect": 0.7676,
+        "q1_any_instability_pct": 14.79,
+        "q4_any_instability_pct": 61.62,
+        "q1_mean_defect_incidents": 0.0493,
+        "q4_mean_defect_incidents": 0.9155,
+        "q4_q1_mean_defect_ratio": 18.57
+      },
+      {
+        "model_id": "B5_rii_w025",
+        "formula_description": "log10(1 + agent_prs) * sqrt(mean_commits) * (1 + 0.25 * non_codex_share)",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.4004,
+        "p_total_incidents": 4.5577040745643477e-45,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.4004,
+          "r_12": 0.9923,
+          "delta_rho": -0.0159,
+          "z_stat": -4.697,
+          "p_value": 2.642948799813638e-06
+        },
+        "rho_incidents_per_pr": 0.3111,
+        "p_incidents_per_pr": 5.744474305759964e-27,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.3111,
+          "r_12": 0.9923,
+          "delta_rho": -0.0093,
+          "z_stat": -2.643,
+          "p_value": 0.008228308960424924
+        },
+        "rho_defects_per_pr": 0.2966,
+        "p_defects_per_pr": 1.5452244088882693e-24,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.2966,
+          "r_12": 0.9923,
+          "delta_rho": -0.0057,
+          "z_stat": -1.634,
+          "p_value": 0.10222465944217474
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2629,
+        "p_szz30_all": 5.042870159179642e-05,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.2629,
+          "r_12": 0.9909,
+          "delta_rho": 0.0033,
+          "z_stat": 0.378,
+          "p_value": 0.7054535023171393
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2213,
+        "p_szz30_cold": 0.0009777121402768432,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.2213,
+          "r_12": 0.9908,
+          "delta_rho": 0.0084,
+          "z_stat": 0.934,
+          "p_value": 0.3500475530284948
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.2991,
+        "p_szz30_3plus_prs_sensitivity": 2.3826631978201625e-05,
+        "auc_any_instability": 0.731,
+        "auc_any_instability_ci95_low": 0.7003,
+        "auc_any_instability_ci95_high": 0.7617,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.731,
+          "diff": -0.0077,
+          "z_stat": -3.557,
+          "p_value": 0.00037454373441248023
+        },
+        "auc_any_defect": 0.7676,
+        "auc_any_defect_ci95_low": 0.7248,
+        "auc_any_defect_ci95_high": 0.8103,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.7676,
+          "diff": -0.0064,
+          "z_stat": -2.088,
+          "p_value": 0.036767998236172605
+        },
+        "cv5_r2_log1p_tot_inc": 0.1815,
+        "cv5_r2_szz30_all": 0.0276,
+        "cv5_r2_szz30_cold": 0.0069,
+        "cv5_logloss_any_instability": 0.5679,
+        "cv5_logloss_any_defect": 0.3276,
+        "cv5_auc_any_instability": 0.7264,
+        "cv5_auc_any_defect": 0.7656,
+        "q1_any_instability_pct": 14.44,
+        "q4_any_instability_pct": 60.56,
+        "q1_mean_defect_incidents": 0.0423,
+        "q4_mean_defect_incidents": 0.9472,
+        "q4_q1_mean_defect_ratio": 22.39
+      },
+      {
+        "model_id": "B6_rii_w050",
+        "formula_description": "log10(1 + agent_prs) * sqrt(mean_commits) * (1 + 0.50 * non_codex_share) [CURRENT]",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.3845,
+        "p_total_incidents": 2.0629331689472184e-41,
+        "mrr_vs_b6_total_incidents": {
+          "z_stat": 0.0,
+          "p_value": 1.0,
+          "r_y1": 0.3845,
+          "r_y2": 0.3845,
+          "r_12": 1.0
+        },
+        "rho_incidents_per_pr": 0.3019,
+        "p_incidents_per_pr": 2.075107797918908e-25,
+        "mrr_vs_b6_incidents_per_pr": {
+          "z_stat": 0.0,
+          "p_value": 1.0,
+          "r_y1": 0.3019,
+          "r_y2": 0.3019,
+          "r_12": 1.0
+        },
+        "rho_defects_per_pr": 0.2908,
+        "p_defects_per_pr": 1.2848130472514913e-23,
+        "mrr_vs_b6_defects_per_pr": {
+          "z_stat": 0.0,
+          "p_value": 1.0,
+          "r_y1": 0.2908,
+          "r_y2": 0.2908,
+          "r_12": 1.0
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2661,
+        "p_szz30_all": 4.0303602444668415e-05,
+        "mrr_vs_b6_szz30_all": {
+          "z_stat": 0.0,
+          "p_value": 1.0,
+          "r_y1": 0.2661,
+          "r_y2": 0.2661,
+          "r_12": 1.0
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2297,
+        "p_szz30_cold": 0.000614517622568058,
+        "mrr_vs_b6_szz30_cold": {
+          "z_stat": 0.0,
+          "p_value": 1.0,
+          "r_y1": 0.2297,
+          "r_y2": 0.2297,
+          "r_12": 1.0
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.3051,
+        "p_szz30_3plus_prs_sensitivity": 1.6035258261929523e-05,
+        "auc_any_instability": 0.7233,
+        "auc_any_instability_ci95_low": 0.6923,
+        "auc_any_instability_ci95_high": 0.7542,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.7233,
+          "diff": 0.0,
+          "z_stat": 0.0,
+          "p_value": 1.0
+        },
+        "auc_any_defect": 0.7611,
+        "auc_any_defect_ci95_low": 0.7189,
+        "auc_any_defect_ci95_high": 0.8033,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.7611,
+          "diff": 0.0,
+          "z_stat": 0.0,
+          "p_value": 1.0
+        },
+        "cv5_r2_log1p_tot_inc": 0.1634,
+        "cv5_r2_szz30_all": 0.0298,
+        "cv5_r2_szz30_cold": 0.0107,
+        "cv5_logloss_any_instability": 0.5738,
+        "cv5_logloss_any_defect": 0.3318,
+        "cv5_auc_any_instability": 0.7184,
+        "cv5_auc_any_defect": 0.7595,
+        "q1_any_instability_pct": 15.14,
+        "q4_any_instability_pct": 60.21,
+        "q1_mean_defect_incidents": 0.0387,
+        "q4_mean_defect_incidents": 0.8521,
+        "q4_q1_mean_defect_ratio": 22.02
+      },
+      {
+        "model_id": "B7_rii_w100",
+        "formula_description": "log10(1 + agent_prs) * sqrt(mean_commits) * (1 + 1.00 * non_codex_share)",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.3564,
+        "p_total_incidents": 2.0749414550230513e-35,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.3564,
+          "r_12": 0.9878,
+          "delta_rho": 0.0282,
+          "z_stat": 6.554,
+          "p_value": 5.6125326608480464e-11
+        },
+        "rho_incidents_per_pr": 0.2838,
+        "p_incidents_per_pr": 1.6078981636958387e-22,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.2838,
+          "r_12": 0.9878,
+          "delta_rho": 0.0181,
+          "z_stat": 4.093,
+          "p_value": 4.265496233224475e-05
+        },
+        "rho_defects_per_pr": 0.2777,
+        "p_defects_per_pr": 1.334572198299114e-21,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.2777,
+          "r_12": 0.9878,
+          "delta_rho": 0.0131,
+          "z_stat": 2.949,
+          "p_value": 0.0031907575458438586
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2637,
+        "p_szz30_all": 4.7681607389808886e-05,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.2637,
+          "r_12": 0.9838,
+          "delta_rho": 0.0024,
+          "z_stat": 0.213,
+          "p_value": 0.8314983305306585
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2334,
+        "p_szz30_cold": 0.0004975876597253016,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.2334,
+          "r_12": 0.9835,
+          "delta_rho": -0.0037,
+          "z_stat": -0.309,
+          "p_value": 0.757346133190044
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.3061,
+        "p_szz30_3plus_prs_sensitivity": 1.4959347862653981e-05,
+        "auc_any_instability": 0.7089,
+        "auc_any_instability_ci95_low": 0.6775,
+        "auc_any_instability_ci95_high": 0.7403,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.7089,
+          "diff": 0.0144,
+          "z_stat": 4.988,
+          "p_value": 6.104632241932251e-07
+        },
+        "auc_any_defect": 0.7477,
+        "auc_any_defect_ci95_low": 0.7055,
+        "auc_any_defect_ci95_high": 0.7898,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.7477,
+          "diff": 0.0135,
+          "z_stat": 3.007,
+          "p_value": 0.0026341972188284046
+        },
+        "cv5_r2_log1p_tot_inc": 0.1385,
+        "cv5_r2_szz30_all": 0.0311,
+        "cv5_r2_szz30_cold": 0.015,
+        "cv5_logloss_any_instability": 0.5825,
+        "cv5_logloss_any_defect": 0.3381,
+        "cv5_auc_any_instability": 0.7032,
+        "cv5_auc_any_defect": 0.7459,
+        "q1_any_instability_pct": 14.08,
+        "q4_any_instability_pct": 58.45,
+        "q1_mean_defect_incidents": 0.0246,
+        "q4_mean_defect_incidents": 0.7746,
+        "q4_q1_mean_defect_ratio": 31.49
+      },
+      {
+        "model_id": "B8_rii_w200",
+        "formula_description": "log10(1 + agent_prs) * sqrt(mean_commits) * (1 + 2.00 * non_codex_share)",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.3245,
+        "p_total_incidents": 2.633567644829436e-29,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.3245,
+          "r_12": 0.9557,
+          "delta_rho": 0.0601,
+          "z_stat": 7.284,
+          "p_value": 3.2507330161024584e-13
+        },
+        "rho_incidents_per_pr": 0.2623,
+        "p_incidents_per_pr": 2.32138550644568e-19,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.2623,
+          "r_12": 0.9557,
+          "delta_rho": 0.0396,
+          "z_stat": 4.674,
+          "p_value": 2.9507747538737306e-06
+        },
+        "rho_defects_per_pr": 0.2596,
+        "p_defects_per_pr": 5.59371317158e-19,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.2596,
+          "r_12": 0.9557,
+          "delta_rho": 0.0312,
+          "z_stat": 3.681,
+          "p_value": 0.00023239380143413868
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2576,
+        "p_szz30_all": 7.214170066759873e-05,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.2576,
+          "r_12": 0.9382,
+          "delta_rho": 0.0085,
+          "z_stat": 0.382,
+          "p_value": 0.7025539928802245
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2308,
+        "p_szz30_cold": 0.000577587534253871,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.2308,
+          "r_12": 0.9356,
+          "delta_rho": -0.0011,
+          "z_stat": -0.046,
+          "p_value": 0.9631852250534116
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.3043,
+        "p_szz30_3plus_prs_sensitivity": 1.6847184938617707e-05,
+        "auc_any_instability": 0.6923,
+        "auc_any_instability_ci95_low": 0.6602,
+        "auc_any_instability_ci95_high": 0.7244,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.6923,
+          "diff": 0.031,
+          "z_stat": 5.547,
+          "p_value": 2.9138147228380262e-08
+        },
+        "auc_any_defect": 0.7297,
+        "auc_any_defect_ci95_low": 0.6864,
+        "auc_any_defect_ci95_high": 0.7729,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.7297,
+          "diff": 0.0315,
+          "z_stat": 3.414,
+          "p_value": 0.0006407464445956634
+        },
+        "cv5_r2_log1p_tot_inc": 0.1139,
+        "cv5_r2_szz30_all": 0.031,
+        "cv5_r2_szz30_cold": 0.0185,
+        "cv5_logloss_any_instability": 0.5917,
+        "cv5_logloss_any_defect": 0.3446,
+        "cv5_auc_any_instability": 0.6856,
+        "cv5_auc_any_defect": 0.7269,
+        "q1_any_instability_pct": 13.73,
+        "q4_any_instability_pct": 58.45,
+        "q1_mean_defect_incidents": 0.0176,
+        "q4_mean_defect_incidents": 0.7676,
+        "q4_q1_mean_defect_ratio": 43.61
+      },
+      {
+        "model_id": "B9_additive_cv_model",
+        "formula_description": "5-fold OOF CV linear/logistic model on [log10(1+agent_prs), log1p(mean_commits), non_codex_share]",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.403,
+        "p_total_incidents": 1.1400262030366359e-45,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.403,
+          "r_12": 0.7521,
+          "delta_rho": -0.0184,
+          "z_stat": -0.97,
+          "p_value": 0.331884637805111
+        },
+        "rho_incidents_per_pr": 0.0838,
+        "p_incidents_per_pr": 0.004672724534751965,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.0838,
+          "r_12": 0.4409,
+          "delta_rho": 0.2181,
+          "z_stat": 7.123,
+          "p_value": 1.056488230233299e-12
+        },
+        "rho_defects_per_pr": 0.2017,
+        "p_defects_per_pr": 6.458442628576361e-12,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.2017,
+          "r_12": 0.6186,
+          "delta_rho": 0.0891,
+          "z_stat": 3.567,
+          "p_value": 0.00036117381235722945
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2159,
+        "p_szz30_all": 0.0009340741910046995,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.2159,
+          "r_12": 0.854,
+          "delta_rho": 0.0502,
+          "z_stat": 1.453,
+          "p_value": 0.14634815228011622
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.169,
+        "p_szz30_cold": 0.012240794209637354,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.169,
+          "r_12": 0.5842,
+          "delta_rho": 0.0606,
+          "z_stat": 1.002,
+          "p_value": 0.31657042940578073
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.0,
+        "p_szz30_3plus_prs_sensitivity": 1.0,
+        "auc_any_instability": 0.7308,
+        "auc_any_instability_ci95_low": 0.6999,
+        "auc_any_instability_ci95_high": 0.7617,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.7308,
+          "diff": -0.0075,
+          "z_stat": -1.15,
+          "p_value": 0.25016001115846986
+        },
+        "auc_any_defect": 0.7957,
+        "auc_any_defect_ci95_low": 0.7554,
+        "auc_any_defect_ci95_high": 0.8361,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.7957,
+          "diff": -0.0346,
+          "z_stat": -3.068,
+          "p_value": 0.002152666784722479
+        },
+        "cv5_r2_log1p_tot_inc": 0.2103,
+        "cv5_r2_szz30_all": 0.036,
+        "cv5_r2_szz30_cold": 0.04,
+        "cv5_logloss_any_instability": 0.564,
+        "cv5_logloss_any_defect": 0.3104,
+        "cv5_auc_any_instability": 0.7308,
+        "cv5_auc_any_defect": 0.7957,
+        "q1_any_instability_pct": 15.49,
+        "q4_any_instability_pct": 62.68,
+        "q1_mean_defect_incidents": 0.0493,
+        "q4_mean_defect_incidents": 1.0669,
+        "q4_q1_mean_defect_ratio": 21.64
+      },
+      {
+        "model_id": "B10_mean_commits_x_non_codex",
+        "formula_description": "sqrt(mean_commits) * (1 + 0.50 * non_codex_share) [no volume scaling]",
+        "n_active_repos": 1138,
+        "rho_total_incidents": 0.1895,
+        "p_total_incidents": 1.158518072699298e-10,
+        "mrr_vs_b6_total_incidents": {
+          "r_y1": 0.3845,
+          "r_y2": 0.1895,
+          "r_12": 0.8167,
+          "delta_rho": 0.195,
+          "z_stat": 11.375,
+          "p_value": 0.0
+        },
+        "rho_incidents_per_pr": 0.1852,
+        "p_incidents_per_pr": 3.0929759328902126e-10,
+        "mrr_vs_b6_incidents_per_pr": {
+          "r_y1": 0.3019,
+          "r_y2": 0.1852,
+          "r_12": 0.8167,
+          "delta_rho": 0.1167,
+          "z_stat": 6.715,
+          "p_value": 1.8810508706224027e-11
+        },
+        "rho_defects_per_pr": 0.1194,
+        "p_defects_per_pr": 5.384093872466504e-05,
+        "mrr_vs_b6_defects_per_pr": {
+          "r_y1": 0.2908,
+          "r_y2": 0.1194,
+          "r_12": 0.8167,
+          "delta_rho": 0.1714,
+          "z_stat": 9.759,
+          "p_value": 0.0
+        },
+        "n_szz_all_repos": 232,
+        "rho_szz30_all": 0.2437,
+        "p_szz30_all": 0.00017828795860720163,
+        "mrr_vs_b6_szz30_all": {
+          "r_y1": 0.2661,
+          "r_y2": 0.2437,
+          "r_12": 0.7278,
+          "delta_rho": 0.0225,
+          "z_stat": 0.479,
+          "p_value": 0.6322935112946324
+        },
+        "n_szz_cold_repos": 219,
+        "rho_szz30_cold": 0.2184,
+        "p_szz30_cold": 0.001141561468700503,
+        "mrr_vs_b6_szz30_cold": {
+          "r_y1": 0.2297,
+          "r_y2": 0.2184,
+          "r_12": 0.7264,
+          "delta_rho": 0.0112,
+          "z_stat": 0.23,
+          "p_value": 0.8179831763054282
+        },
+        "n_szz_3plus_prs_repos": 193,
+        "rho_szz30_3plus_prs_sensitivity": 0.2718,
+        "p_szz30_3plus_prs_sensitivity": 0.00013151648831995994,
+        "auc_any_instability": 0.6187,
+        "auc_any_instability_ci95_low": 0.5859,
+        "auc_any_instability_ci95_high": 0.6514,
+        "delong_b6_minus_cand_any_instability": {
+          "auc_a": 0.7233,
+          "auc_b": 0.6187,
+          "diff": 0.1046,
+          "z_stat": 9.446,
+          "p_value": 0.0
+        },
+        "auc_any_defect": 0.6007,
+        "auc_any_defect_ci95_low": 0.558,
+        "auc_any_defect_ci95_high": 0.6434,
+        "delong_b6_minus_cand_any_defect": {
+          "auc_a": 0.7611,
+          "auc_b": 0.6007,
+          "diff": 0.1604,
+          "z_stat": 9.318,
+          "p_value": 0.0
+        },
+        "cv5_r2_log1p_tot_inc": 0.0112,
+        "cv5_r2_szz30_all": 0.0505,
+        "cv5_r2_szz30_cold": 0.0555,
+        "cv5_logloss_any_instability": 0.6347,
+        "cv5_logloss_any_defect": 0.3854,
+        "cv5_auc_any_instability": 0.6036,
+        "cv5_auc_any_defect": 0.5859,
+        "q1_any_instability_pct": 17.96,
+        "q4_any_instability_pct": 40.49,
+        "q1_mean_defect_incidents": 0.1761,
+        "q4_mean_defect_incidents": 0.3768,
+        "q4_q1_mean_defect_ratio": 2.14
+      }
+    ],
+    "mrr_fdr_table": [
+      {
+        "comparison": "B1_log_agent_prs::tot_inc",
+        "raw_p": 0.9814013637835606,
+        "bh_q": 0.9814013637835605,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B1_log_agent_prs::inc_per_pr",
+        "raw_p": 0.10877451180523723,
+        "bh_q": 0.195794121249427,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B1_log_agent_prs::def_per_pr",
+        "raw_p": 0.5205094449727825,
+        "bh_q": 0.7097856067810671,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B1_log_agent_prs::szz30_all",
+        "raw_p": 0.0064004771404251315,
+        "bh_q": 0.014401073565956546,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B1_log_agent_prs::szz30_cold",
+        "raw_p": 0.009624414039946405,
+        "bh_q": 0.01968630144534492,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B2_sqrt_mean_commits::tot_inc",
+        "raw_p": 0.0,
+        "bh_q": 0.0,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B2_sqrt_mean_commits::inc_per_pr",
+        "raw_p": 9.906684361737916e-08,
+        "bh_q": 3.7150066356517186e-07,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B2_sqrt_mean_commits::def_per_pr",
+        "raw_p": 0.0,
+        "bh_q": 0.0,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B2_sqrt_mean_commits::szz30_all",
+        "raw_p": 0.6176134311786099,
+        "bh_q": 0.7487686317962752,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B2_sqrt_mean_commits::szz30_cold",
+        "raw_p": 0.5785069427929905,
+        "bh_q": 0.7231336784912382,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B3_non_codex_share::tot_inc",
+        "raw_p": 0.0,
+        "bh_q": 0.0,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B3_non_codex_share::inc_per_pr",
+        "raw_p": 4.551914400963142e-14,
+        "bh_q": 2.9262306863334484e-13,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B3_non_codex_share::def_per_pr",
+        "raw_p": 3.197442310920451e-14,
+        "bh_q": 2.398081733190338e-13,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B3_non_codex_share::szz30_all",
+        "raw_p": 0.1637748938669774,
+        "bh_q": 0.27295815644496235,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B3_non_codex_share::szz30_cold",
+        "raw_p": 0.5604208195931437,
+        "bh_q": 0.7205410537626133,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B4_product_w0::tot_inc",
+        "raw_p": 0.0005668281413853116,
+        "bh_q": 0.001417070353463279,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B4_product_w0::inc_per_pr",
+        "raw_p": 0.10634588353095298,
+        "bh_q": 0.195794121249427,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B4_product_w0::def_per_pr",
+        "raw_p": 0.44327236230178513,
+        "bh_q": 0.6233517594868854,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B4_product_w0::szz30_all",
+        "raw_p": 0.5444101351372272,
+        "bh_q": 0.7205410537626133,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B4_product_w0::szz30_cold",
+        "raw_p": 0.2812091728615005,
+        "bh_q": 0.4519433135274115,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B5_rii_w025::tot_inc",
+        "raw_p": 2.642948799813638e-06,
+        "bh_q": 9.148668922431824e-06,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B5_rii_w025::inc_per_pr",
+        "raw_p": 0.008228308960424924,
+        "bh_q": 0.01763209062948198,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B5_rii_w025::def_per_pr",
+        "raw_p": 0.10222465944217474,
+        "bh_q": 0.195794121249427,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B5_rii_w025::szz30_all",
+        "raw_p": 0.7054535023171393,
+        "bh_q": 0.7936351901067817,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B5_rii_w025::szz30_cold",
+        "raw_p": 0.3500475530284948,
+        "bh_q": 0.5081335447187827,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B7_rii_w100::tot_inc",
+        "raw_p": 5.6125326608480464e-11,
+        "bh_q": 2.2960360885287463e-10,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B7_rii_w100::inc_per_pr",
+        "raw_p": 4.265496233224475e-05,
+        "bh_q": 0.00012796488699673425,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B7_rii_w100::def_per_pr",
+        "raw_p": 0.0031907575458438586,
+        "bh_q": 0.007557057345419665,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B7_rii_w100::szz30_all",
+        "raw_p": 0.8314983305306585,
+        "bh_q": 0.8701726714855729,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B7_rii_w100::szz30_cold",
+        "raw_p": 0.757346133190044,
+        "bh_q": 0.8312335608183409,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B8_rii_w200::tot_inc",
+        "raw_p": 3.2507330161024584e-13,
+        "bh_q": 1.828537321557633e-12,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B8_rii_w200::inc_per_pr",
+        "raw_p": 2.9507747538737306e-06,
+        "bh_q": 9.484633137451276e-06,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B8_rii_w200::def_per_pr",
+        "raw_p": 0.00023239380143413868,
+        "bh_q": 0.000653607566533515,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B8_rii_w200::szz30_all",
+        "raw_p": 0.7025539928802245,
+        "bh_q": 0.7936351901067817,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B8_rii_w200::szz30_cold",
+        "raw_p": 0.9631852250534116,
+        "bh_q": 0.9814013637835605,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B9_additive_cv_model::tot_inc",
+        "raw_p": 0.331884637805111,
+        "bh_q": 0.4978269567076665,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B9_additive_cv_model::inc_per_pr",
+        "raw_p": 1.056488230233299e-12,
+        "bh_q": 5.282441151166495e-12,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B9_additive_cv_model::def_per_pr",
+        "raw_p": 0.00036117381235722945,
+        "bh_q": 0.0009560483268279603,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B9_additive_cv_model::szz30_all",
+        "raw_p": 0.14634815228011622,
+        "bh_q": 0.253294878946355,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B9_additive_cv_model::szz30_cold",
+        "raw_p": 0.31657042940578073,
+        "bh_q": 0.49122997666414253,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B10_mean_commits_x_non_codex::tot_inc",
+        "raw_p": 0.0,
+        "bh_q": 0.0,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B10_mean_commits_x_non_codex::inc_per_pr",
+        "raw_p": 1.8810508706224027e-11,
+        "bh_q": 8.464728917800812e-11,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B10_mean_commits_x_non_codex::def_per_pr",
+        "raw_p": 0.0,
+        "bh_q": 0.0,
+        "significant_q_lt_0_05": true
+      },
+      {
+        "comparison": "B10_mean_commits_x_non_codex::szz30_all",
+        "raw_p": 0.6322935112946324,
+        "bh_q": 0.7487686317962752,
+        "significant_q_lt_0_05": false
+      },
+      {
+        "comparison": "B10_mean_commits_x_non_codex::szz30_cold",
+        "raw_p": 0.8179831763054282,
+        "bh_q": 0.8701726714855729,
+        "significant_q_lt_0_05": false
+      }
+    ],
+    "standardized_covariate_decompositions": {
+      "ols_log1p_total_incidents_n1138": {
+        "n_obs": 1138,
+        "r2": 0.2169,
+        "coefficients": [
+          {
+            "feature": "intercept",
+            "std_beta": 0.49119,
+            "se": 0.0217,
+            "t_stat": 22.632,
+            "p_value": 6.975791381901292e-94
+          },
+          {
+            "feature": "log10_agent_prs",
+            "std_beta": 0.36043,
+            "se": 0.02177,
+            "t_stat": 16.553,
+            "p_value": 2.7374733665714256e-55
+          },
+          {
+            "feature": "log1p_mean_commits",
+            "std_beta": 0.12527,
+            "se": 0.027,
+            "t_stat": 4.64,
+            "p_value": 3.882795725968468e-06
+          },
+          {
+            "feature": "non_codex_share",
+            "std_beta": 0.00083,
+            "se": 0.02702,
+            "t_stat": 0.031,
+            "p_value": 0.9756188027694538
+          }
+        ]
+      },
+      "logit_any_instability_n1138": {
+        "n_obs": 1138,
+        "n_events": 394,
+        "coefficients": [
+          {
+            "feature": "intercept",
+            "std_coef": -0.71869,
+            "se": 0.06936,
+            "z_stat": -10.362,
+            "p_value": 0.0,
+            "std_odds_ratio": 0.4874
+          },
+          {
+            "feature": "log10_agent_prs",
+            "std_coef": 0.84002,
+            "se": 0.07564,
+            "z_stat": 11.106,
+            "p_value": 0.0,
+            "std_odds_ratio": 2.3164
+          },
+          {
+            "feature": "log1p_mean_commits",
+            "std_coef": 0.37422,
+            "se": 0.08366,
+            "z_stat": 4.473,
+            "p_value": 7.70352935908214e-06,
+            "std_odds_ratio": 1.4539
+          },
+          {
+            "feature": "non_codex_share",
+            "std_coef": 0.13271,
+            "se": 0.08555,
+            "z_stat": 1.551,
+            "p_value": 0.1208252621400594,
+            "std_odds_ratio": 1.1419
+          }
+        ]
+      },
+      "logit_any_defect_n1138": {
+        "n_obs": 1138,
+        "n_events": 149,
+        "coefficients": [
+          {
+            "feature": "intercept",
+            "std_coef": -2.34845,
+            "se": 0.12002,
+            "z_stat": -19.567,
+            "p_value": 0.0,
+            "std_odds_ratio": 0.0955
+          },
+          {
+            "feature": "log10_agent_prs",
+            "std_coef": 1.07476,
+            "se": 0.09153,
+            "z_stat": 11.742,
+            "p_value": 0.0,
+            "std_odds_ratio": 2.9293
+          },
+          {
+            "feature": "log1p_mean_commits",
+            "std_coef": 0.09037,
+            "se": 0.13202,
+            "z_stat": 0.685,
+            "p_value": 0.4936403893592005,
+            "std_odds_ratio": 1.0946
+          },
+          {
+            "feature": "non_codex_share",
+            "std_coef": 0.47085,
+            "se": 0.13593,
+            "z_stat": 3.464,
+            "p_value": 0.0005322492455153149,
+            "std_odds_ratio": 1.6014
+          }
+        ]
+      },
+      "ols_bare_git_szz30_all_n232": {
+        "n_obs": 232,
+        "r2": 0.0731,
+        "coefficients": [
+          {
+            "feature": "intercept",
+            "std_beta": 0.39282,
+            "se": 0.02057,
+            "t_stat": 19.092,
+            "p_value": 3.497279880566336e-49
+          },
+          {
+            "feature": "log10_agent_prs",
+            "std_beta": 0.02312,
+            "se": 0.02066,
+            "t_stat": 1.119,
+            "p_value": 0.26418767561582407
+          },
+          {
+            "feature": "log1p_mean_commits",
+            "std_beta": 0.06627,
+            "se": 0.02351,
+            "t_stat": 2.819,
+            "p_value": 0.005242932689686579
+          },
+          {
+            "feature": "non_codex_share",
+            "std_beta": 0.02754,
+            "se": 0.02346,
+            "t_stat": 1.174,
+            "p_value": 0.2416163341537222
+          }
+        ]
+      },
+      "ols_bare_git_szz30_cold_n219": {
+        "n_obs": 219,
+        "r2": 0.0651,
+        "coefficients": [
+          {
+            "feature": "intercept",
+            "std_beta": 0.32864,
+            "se": 0.02202,
+            "t_stat": 14.924,
+            "p_value": 4.861720849000156e-35
+          },
+          {
+            "feature": "log10_agent_prs",
+            "std_beta": -0.01161,
+            "se": 0.02226,
+            "t_stat": -0.522,
+            "p_value": 0.6024907597494158
+          },
+          {
+            "feature": "log1p_mean_commits",
+            "std_beta": 0.05061,
+            "se": 0.02595,
+            "t_stat": 1.951,
+            "p_value": 0.05241051575041947
+          },
+          {
+            "feature": "non_codex_share",
+            "std_beta": 0.04659,
+            "se": 0.02589,
+            "t_stat": 1.8,
+            "p_value": 0.073285970980225
+          }
+        ]
+      }
+    },
+    "decision_flags": {
+      "b6_significantly_beats_b4_on_any_metric": false,
+      "b6_significantly_worse_than_b4_on_total_incidents": true,
+      "b6_significantly_beats_b2_on_bare_git_szz": false,
+      "b9_beats_b6_on_cv_logloss_auc_and_cold_szz": true
+    },
+    "recommendation": "RETIRE_RII_USE_COVARIATES",
+    "recommendation_rationale": "Current B6_rii_w050 (tot_inc rho=0.3845, def/pr rho=0.2908, szz30_all rho=0.2661, szz30_cold rho=0.2297) never significantly outperforms zero-weight B4_product_w0 (tot_inc rho=0.4124, MRR p=5.668e-04; B6 is significantly WORSE on total_incidents, Z=-3.447). On defects_per_pr, single-term B1_log_agent_prs alone (rho=0.3073, AUC=0.78) exceeds B6 (rho=0.2908, AUC=0.7611). On independent bare-git 30d SZZ, B6 adds zero significant lift over single-term B2_sqrt_mean_commits (rho=0.2412 all / 0.2016 cold; MRR p=0.618 / 0.579) while losing cold-file CV R^2 (0.0107 vs B2=0.0408 and B9=0.04). B9_additive_cv_model outperforms B6 on 5-fold CV Log-Loss (instability 0.564 vs 0.5738; defect 0.3104 vs 0.3318) and CV AUC (defect 0.7957 vs 0.7595), while standardized regressions show volume (log10 agent_prs) drives cumulative incidents whereas commit thrashing (mean_commits) drives per-PR bare-git SZZ."
+  },
+  "audit_b1_corpus_inventory": {
+    "manifest_dataset_ids": [
+      "DS-01_aidev",
+      "DS-02_agenticflict",
+      "DS-03_devgpt",
+      "DS-04_coderabbit",
+      "DS-05_codage",
+      "DS-06_agentic_prs",
+      "DS-07_code_review_bench",
+      "DS-09_gharchive_streams",
+      "DS-10_jev_pr_reviews",
+      "DS-11_tier1_git_clones"
+    ],
+    "corpus_inventory": [
+      {
+        "corpus_id": "DS-01_aidev",
+        "in_manifest": true,
+        "path": "scratch/aidev",
+        "raw_units": "33,596 agent + 6,618 human PR rows (40,158 deduplicated across 2,807 repos)",
+        "classification": "TRACK1_PRIMARY_CORE",
+        "track1_analyzed_prs": 40158,
+        "track1_role": "Core of p18 M1 (N=6,004 human-reviewed), M2 (58 SAST repos), M3 (N=5,916 u30 SZZ), Mode I/II (22,624), 810-repo paired penalty (16,319), RII_r (N=1,138 active).",
+        "track2_or_3_overlap": "Shared raw hub: NQ-04/06/07 live in Track 2; NQ-03/08 live in Track 3."
+      },
+      {
+        "corpus_id": "DS-01_aidev::aidev_all_repo",
+        "in_manifest": false,
+        "path": "scratch/aidev/aidev_all_repo.parquet",
+        "raw_units": "116,211 repos (MSR 2026 932,791-PR census)",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Checked once in p14 Ring-6 census verification; zero Track 1 statistical tests.",
+        "track2_or_3_overlap": "None (macro census reference only)."
+      },
+      {
+        "corpus_id": "DS-10_jev_pr_reviews",
+        "in_manifest": true,
+        "path": "scratch/jev_pr_reviews",
+        "raw_units": "6,055 mined PRs / 215 repos (553 reparsed Jev PRs; 410 linked non-Overdrafter Jev PRs)",
+        "classification": "TRACK1_PRIMARY_CORE",
+        "track1_analyzed_prs": 6055,
+        "track1_role": "Core of p12, p16, and p18 M4 TypeSafe Jev sub-regime case study & refreshed SZZ (excl. Overdrafter).",
+        "track2_or_3_overlap": "Track 3 summarizes practitioner takeaways (Myth #5) citing shared pr-analysis."
+      },
+      {
+        "corpus_id": "DS-11_tier1_git_clones",
+        "in_manifest": true,
+        "path": "scratch/git_clones",
+        "raw_units": "513 bare-git clones on disk (437 linked in Track 1; 76 unused/Track-2)",
+        "classification": "TRACK1_PRIMARY_CORE",
+        "track1_analyzed_prs": 10799,
+        "track1_role": "Ground-truth bare-git SZZ across 437 unique repos (10,799 union PRs = 10,401 unique canonical ledger PRs from 10,410 rows + 241 net-new SAST + 157 net-new Jev) + N=233 line-level git blame.",
+        "track2_or_3_overlap": "76 remaining bare clones on disk are unused in Track 1 (Track 2 polyglot/unlinked)."
+      },
+      {
+        "corpus_id": "DS-07_code_review_bench",
+        "in_manifest": true,
+        "path": "scratch/code_review_bench",
+        "raw_units": "1,135 online bot PRs (15 tools), 150 Task-2 human audits (125 Task-1 & 136 offline unused)",
+        "classification": "TRACK1_PRIMARY_CORE",
+        "track1_analyzed_prs": 1135,
+        "track1_role": "p12 & p13 Prose-Bot Plausibility Trap proof (98.67% actionable-sounding vs 24.00% factually accurate; precision=0.597, recall=0.387).",
+        "track2_or_3_overlap": "human_annotations_task1.parquet (125) and offline_golden_issues.parquet (136) are verified only, unused in Track 1."
+      },
+      {
+        "corpus_id": "DS-04_coderabbit::yaml_configs",
+        "in_manifest": true,
+        "path": "scratch/coderabbit/coderabbit_configuration_files.zip",
+        "raw_units": "345 .coderabbit.yaml configs (323 repos / 76,734 PRs in SM-06)",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "study scope boundary Track 1 Axis-2 tool-binding context (SM-06: semgrep/ast-grep cuts chill noise -33.9%).",
+        "track2_or_3_overlap": "Do NOT count 76,734 PRs as Track 1 primary causal N."
+      },
+      {
+        "corpus_id": "DS-04_coderabbit::pull_requests",
+        "in_manifest": true,
+        "path": "scratch/coderabbit/pull_requests.parquet",
+        "raw_units": "companion practitioner longitudinal corpus (excluded from primary N)",
+        "classification": "TRACK3_EXCLUSIVE",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Excluded from Track 1 under study scope boundary.",
+        "track2_or_3_overlap": "Companion practitioner study (SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "corpus_id": "DS-02_agenticflict",
+        "in_manifest": true,
+        "path": "scratch/agenticflict",
+        "raw_units": "105,533 evaluated PRs (142,652 raw)",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "study scope boundary Macro Synthesis Economics context (RV-08 blast-radius beta=0.450, 28.06% conflicts).",
+        "track2_or_3_overlap": "agenticflict_conflict_files_clean.csv language breakdown used in Track 2 NQ-07."
+      },
+      {
+        "corpus_id": "DS-06_agentic_prs",
+        "in_manifest": true,
+        "path": "scratch/agentic_prs",
+        "raw_units": "334,039 PRs / 49,042 test evals",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "study scope boundary Macro Synthesis Economics context (RV-09 5.83 vs 40.42 file cliff; 44.36% test adaptedness).",
+        "track2_or_3_overlap": "NQ-06 189-PR SZZ test-shield subset belongs strictly to Track 2."
+      },
+      {
+        "corpus_id": "DS_EXTRA_codereviewer",
+        "in_manifest": false,
+        "path": "scratch/codereviewer",
+        "raw_units": "11,013 test reviews / 11,626 qual0 / 10,169 gen",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "study scope boundary Macro Synthesis Economics pre-LLM human review baseline (116.1 chars, 37.36% critique).",
+        "track2_or_3_overlap": "Unlisted in datasets_manifest.toml despite physical presence & test_data_integrity assertions."
+      },
+      {
+        "corpus_id": "DS_EXTRA_swe_prbench",
+        "in_manifest": false,
+        "path": "scratch/swebench/swe_prbench_prs.parquet",
+        "raw_units": "350 PRs / 100 eval tasks",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "p12b offline Arm-0 deductive gate slice + RVS=0.500 context (live Jev inference pending API credentials).",
+        "track2_or_3_overlap": "Unlisted in datasets_manifest.toml."
+      },
+      {
+        "corpus_id": "DS_EXTRA_gitinject",
+        "in_manifest": false,
+        "path": "scratch/gitinject",
+        "raw_units": "19 adversarial scenarios (11 malicious, 8 benign)",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "p12b offline Arm-0 static INV-02/INV-05 gate check (10/11 recall, 0/8 FPR); not a PR population.",
+        "track2_or_3_overlap": "Unlisted in datasets_manifest.toml."
+      },
+      {
+        "corpus_id": "DS_09_gharchive_streams::hourly_2025_07_15",
+        "in_manifest": true,
+        "path": "scratch/gharchive/gharchive_2025-07-15-15.json.gz",
+        "raw_units": "164,140 events / 6,185 PRs",
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "track1_analyzed_prs": 0,
+        "track1_role": "p05 macro background check for global bot-only approval skew (171 approve vs 5 reject = 34.2:1).",
+        "track2_or_3_overlap": "Mixed human+bot firehose; excluded from primary Track 1 N."
+      },
+      {
+        "corpus_id": "EXCLUDED_MULTI_LANGUAGE_AST_BENCHMARK",
+        "in_manifest": false,
+        "path": "excluded",
+        "raw_units": "2,110 multi-language AST tasks",
+        "classification": "TRACK2_EXCLUSIVE",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Excluded as out-of-scope external benchmark.",
+        "track2_or_3_overlap": "Out of scope for this empirical study."
+      },
+      {
+        "corpus_id": "EXCLUDED_UNUSED_RULE_BENCHMARK",
+        "in_manifest": false,
+        "path": "excluded",
+        "raw_units": "100 open PRs + 8 repo rule JSONLs",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Cataloged upstream only; zero empirical tests read or evaluate it here.",
+        "track2_or_3_overlap": "Excluded from study claims."
+      },
+      {
+        "corpus_id": "DS_03_devgpt",
+        "in_manifest": true,
+        "path": "scratch/devgpt/devgpt.sqlite",
+        "raw_units": "1,690 PRs / 40,866 conversation turns",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Only read in exploratory p05/p01/p02; cognitive-debt narrative closed under Rule 11 (BP-24).",
+        "track2_or_3_overlap": "Closed BP-24 territory; zero Track 1 TSE dependency."
+      },
+      {
+        "corpus_id": "DS_EXTRA_codechat",
+        "in_manifest": false,
+        "path": "scratch/codechat/codechat_conversations.jsonl",
+        "raw_units": "351 dialogues (1,087 turns)",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Only read in exploratory p05/p01/p02; zero Track 1 p12-p18 dependency.",
+        "track2_or_3_overlap": "Closed BP-24 cognitive-debt background."
+      },
+      {
+        "corpus_id": "DS_05_codage",
+        "in_manifest": true,
+        "path": "scratch/codage/codage_pr_sample.parquet",
+        "raw_units": "10,000 events / 1,309 repos (99.5% Sweep)",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Only summarized in exploratory p05/p06; zero Track 1 p12-p18 causal/SZZ tests rely on it.",
+        "track2_or_3_overlap": "Avoid pooling 10k Sweep rows into Track 1 headline PR totals."
+      },
+      {
+        "corpus_id": "DS_09_gharchive_streams::3day_and_3month",
+        "in_manifest": true,
+        "path": "scratch/gharchive_3days & scratch/gharchive_3months",
+        "raw_units": "510,132 stream events (5,798 PR decisions across 10 snapshots)",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Only verified in p01/p02/p05; zero Track 1 p12-p18 causal/SZZ tests rely on it.",
+        "track2_or_3_overlap": "Never pool into Track 1 PR counts."
+      },
+      {
+        "corpus_id": "DS_EXTRA_swebench_verified",
+        "in_manifest": false,
+        "path": "scratch/swebench/swebench_verified.parquet",
+        "raw_units": "500 verified Python benchmark tasks",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Only used in p02/p05 descriptive patch-to-test ratio; zero Track 1 p12-p18 dependency.",
+        "track2_or_3_overlap": "None."
+      },
+      {
+        "corpus_id": "DS_EXTRA_live_pr_sample",
+        "in_manifest": false,
+        "path": "scratch/live_pr_sample/live_agent_prs_sample.json",
+        "raw_units": "30 live GitHub PRs",
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "track1_analyzed_prs": 0,
+        "track1_role": "Small N=30 exploratory probe in p01/p02; zero Track 1 p12-p18 dependency.",
+        "track2_or_3_overlap": "None."
+      }
+    ],
+    "corpus_counts_by_classification": {
+      "TRACK1_PRIMARY_CORE": 4,
+      "TRACK1_SUPPORTING_CONTEXT": 7,
+      "TRACK2_EXCLUSIVE": 1,
+      "TRACK3_EXCLUSIVE": 1,
+      "CATALOGED_ONLY_UNUSED_IN_TRACK1": 8
+    },
+    "honest_track1_totals": {
+      "prior_mixed_cohort_padded_coding_agent_prs": 379177,
+      "prior_mixed_cohort_padded_total_artifacts": 596498,
+      "honest_deduplicated_track1_primary_corpora_prs": {
+        "aidev_curated_agent_prs": 33596,
+        "aidev_curated_human_prs": 6618,
+        "aidev_ai_human_pr_overlap": 56,
+        "aidev_deduplicated_prs": 40158,
+        "aidev_curated_repos": 2807,
+        "jev_mined_prs": 6055,
+        "jev_mined_repos": 215,
+        "aidev_jev_pr_overlap": 0,
+        "aidev_plus_jev_deduplicated_prs": 46213,
+        "codereviewbench_online_prs": 1135,
+        "codereviewbench_task2_human_audits": 150,
+        "total_deduplicated_track1_primary_prs_with_crb": 47348
+      },
+      "honest_track1_analytical_sample_sizes": {
+        "m1_curated_human_reviewed_prs": 6004,
+        "m1_cohort_c_bot_plus_human_prs": 1676,
+        "m1_shared_repos_both_orders": 85,
+        "m2_cloned_and_linked_sast_repos": 58,
+        "m2_total_sast_prs_linked": 141,
+        "m3_szz_u30_regression_prs": 5916,
+        "m3_line_level_git_blame_verifiable_prs": 233,
+        "m4_jev_linked_repos": 148,
+        "m4_jev_signaled_linked_prs": 410,
+        "bare_git_clones_on_disk": 513,
+        "bare_git_clones_linked_in_track1_union": 437,
+        "bare_git_clones_unused_in_track1": 76,
+        "bare_git_szz_rows_canonical_ledger": 10410,
+        "bare_git_szz_prs_canonical_ledger": 10401,
+        "bare_git_szz_prs_track1_dedup_union": 10799,
+        "active_repos_3plus_prs_rii_ablation": 1138,
+        "active_repos_overlapping_aidev_szz_u30": 232
+      },
+      "supporting_macro_context_counts_not_in_primary_n": {
+        "agenticflict_evaluated_prs": 105533,
+        "agentic_prs_macro_total": 334039,
+        "agentic_prs_test_evals": 49042,
+        "codereviewer_pre_llm_reviews": 11013,
+        "coderabbit_yaml_configs_sm06": 345,
+        "swe_prbench_prs": 350,
+        "gitinject_static_scenarios": 19,
+        "gharchive_1h_pr_decisions": 6185
+      },
+      "track1_padding_reduction_pct": 87.51
+    },
+    "results_json_audit": [
+      {
+        "filename": "empirical_results_summary.json",
+        "size_bytes": 26283,
+        "classification": "MULTI_TRACK_SHARED_HUB",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Shared summary referencing CodAGE, CodeRabbit, GHArchive"
+      },
+      {
+        "filename": "empirical_rii_calibration.json",
+        "size_bytes": 1715,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Duplicate p07 RII_r JSON mirror"
+      },
+      {
+        "filename": "exploratory_summary.json",
+        "size_bytes": 8535,
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p02 raw schema exploration across all 18 scratch dirs"
+      },
+      {
+        "filename": "jev_judgment_and_szz_outcomes.json",
+        "size_bytes": 100412,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "NQ-01 author self-triage & NQ-02 hotspot-controlled Jev SZZ"
+      },
+      {
+        "filename": "jev_offline_reparse_audit.json",
+        "size_bytes": 6634,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Offline deterministic Jev signal reparse audit (553 PRs)"
+      },
+      {
+        "filename": "jev_vs_prose_tollgate_results.json",
+        "size_bytes": 24439,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "6,055-PR Jev vs Prose compression & 1,135 CodeReviewBench"
+      },
+      {
+        "filename": "msr_aidev_results.json",
+        "size_bytes": 20169,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "AIDev Mode I/II & 810-repo paired penalty core"
+      },
+      {
+        "filename": "multi_dataset_triangulation_results.json",
+        "size_bytes": 289284,
+        "classification": "MULTI_TRACK_SHARED_HUB",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Shared multi-corpus summary (excluded from standalone package)."
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_08",
+        "size_bytes": 205033,
+        "classification": "MULTI_TRACK_SHARED_HUB",
+        "excluded_by_track1_export_bridge": true,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "open_vectors_rv01_rv10_results.json",
+        "size_bytes": 49336,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Pre-p18 RV-01..10 & SM-01..07 scorecard (contains SM-06 & macro refs)"
+      },
+      {
+        "filename": "raw_patch_and_sociotechnical_results.json",
+        "size_bytes": 26245,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "20,586 diff hunks, 250 veto overrides, bot brain families"
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_11",
+        "size_bytes": 1715,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "sample_size_and_power_audit_results.json",
+        "size_bytes": 23478,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Concentric ring power audit (includes Ring 5 CodeRabbit SM-06)"
+      },
+      {
+        "filename": "szz_and_constraints_summary.json",
+        "size_bytes": 100487,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "10,410 rows (10,401 unique PRs) across 280 SZZ repos & architectural constraints"
+      },
+      {
+        "filename": "telemetry_catalog_summary.json",
+        "size_bytes": 63633,
+        "classification": "MULTI_TRACK_SHARED_HUB",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Shared hub catalog carrying 379,177 / 596,498 mixed-cohort headline"
+      },
+      {
+        "filename": "track1_causal_mechanism_yield_results.json",
+        "size_bytes": 254830,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18b ZeroInline absorption & 3-arm same-repo defect yield core"
+      },
+      {
+        "filename": "track1_rii_ablation_and_corpus_audit.json",
+        "size_bytes": 84477,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18c RII_r ablation, honest corpus audit, & Jev power/MDE"
+      },
+      {
+        "filename": "track1_tse_hardening_results.json",
+        "size_bytes": 71017,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18 Modules 1-4 causal, SAST, git blame, & Jev sub-regime core"
+      },
+      {
+        "filename": "trimodal_eval_manifest.json",
+        "size_bytes": 1257059,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "1,069 frozen evaluation artifact manifest"
+      },
+      {
+        "filename": "trimodal_jev_benchmark_results.json",
+        "size_bytes": 4456,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Offline Arm 0 & Arm A only (live Jev API pending keys)"
+      },
+      {
+        "filename": "verified_pr_regressions_ledger.json",
+        "size_bytes": 24114,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "35 SHA- and issue-verified revert/defect PRs"
+      }
+    ],
+    "results_csv_audit": [
+      {
+        "filename": "agentic_prs_test_quality_and_blast_radius_log.csv",
+        "rows": 33,
+        "size_bytes": 3116,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "RV-09 AgenticPRs 49k test adaptedness log"
+      },
+      {
+        "filename": "agenticflict_cleaned_scaling_log.csv",
+        "rows": 39,
+        "size_bytes": 3719,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "RV-08 AgenticFlict 105k scaling log"
+      },
+      {
+        "filename": "aidev_execution_modes_and_task_penalties_log.csv",
+        "rows": 42,
+        "size_bytes": 4730,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Mode I vs Mode II & paired task penalties"
+      },
+      {
+        "filename": "aidev_operator_config_prs_log.csv",
+        "rows": 225,
+        "size_bytes": 31182,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "225 host/CI/agent-contract boundary mutations (SM-03)"
+      },
+      {
+        "filename": "aidev_repo_rii_calibration_log.csv",
+        "rows": 2807,
+        "size_bytes": 272905,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p07 2,807-repo RII_r table (ablation source; RII_r metric retired/critiqued)"
+      },
+      {
+        "filename": "analyzed_human_reviewed_prs_log.csv",
+        "rows": 5997,
+        "size_bytes": 980460,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Curated human-reviewed AIDev PR ledger"
+      },
+      {
+        "filename": "analyzed_repositories_log.csv",
+        "rows": 2807,
+        "size_bytes": 300781,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "2,807 AIDev repository metadata ledger"
+      },
+      {
+        "filename": "code_review_bench_15tools_log.csv",
+        "rows": 34,
+        "size_bytes": 1924,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "CodeReviewBench 15-bot P/R/F1 breakdown"
+      },
+      {
+        "filename": "coderabbit_policy_outcomes_log.csv",
+        "rows": 11,
+        "size_bytes": 524,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "SM-06 345-config .coderabbit.yaml tool-binding summary"
+      },
+      {
+        "filename": "human_veto_overrides_and_dismissals_log.csv",
+        "rows": 250,
+        "size_bytes": 48386,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "250 human veto overrides/dismissals"
+      },
+      {
+        "filename": "jev_2x2_tollgate_effectiveness_log.csv",
+        "rows": 16,
+        "size_bytes": 1639,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Jev vs prose 2x2 merge/human-comment rates"
+      },
+      {
+        "filename": "jev_decision_model_tollgate_log.csv",
+        "rows": 21,
+        "size_bytes": 2110,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Mined Jev bot-family tollgate summary"
+      },
+      {
+        "filename": "jev_szz_within_repo_outcomes_log.csv",
+        "rows": 87,
+        "size_bytes": 8033,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "NQ-02 Jev within-repo SZZ outcomes"
+      },
+      {
+        "filename": "jev_top_rules_and_commit_followthrough_log.csv",
+        "rows": 37,
+        "size_bytes": 2446,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Sentry DML rules, commit followthrough, CRB tools"
+      },
+      {
+        "filename": "jev_verbosity_vs_human_judgment_log.csv",
+        "rows": 8,
+        "size_bytes": 729,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "NQ-01 Jev author self-triage log"
+      },
+      {
+        "filename": "multi_dataset_summary_log.csv",
+        "rows": 17,
+        "size_bytes": 5754,
+        "classification": "MULTI_TRACK_SHARED_HUB",
+        "excluded_by_track1_export_bridge": false,
+        "note": "17-corpus shared hub summary"
+      },
+      {
+        "filename": "multi_scale_sample_persistence_log.csv",
+        "rows": 25,
+        "size_bytes": 8603,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Concentric ring power comparisons"
+      },
+      {
+        "filename": "normalized_post_merge_hazard_log.csv",
+        "rows": 7,
+        "size_bytes": 1039,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Normalized post-merge hazard summary"
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_18",
+        "rows": 15,
+        "size_bytes": 1170,
+        "classification": "TRACK3_EXCLUSIVE",
+        "excluded_by_track1_export_bridge": true,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_19",
+        "rows": 28,
+        "size_bytes": 2944,
+        "classification": "TRACK2_EXCLUSIVE",
+        "excluded_by_track1_export_bridge": true,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "nq05_review_speed_bimodality_log.csv",
+        "rows": 10,
+        "size_bytes": 1133,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "NQ-05 Bot-First vs Human-First arrival ordering ledger"
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_21",
+        "rows": 37,
+        "size_bytes": 3506,
+        "classification": "TRACK2_EXCLUSIVE",
+        "excluded_by_track1_export_bridge": true,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_22",
+        "rows": 48,
+        "size_bytes": 4925,
+        "classification": "TRACK2_EXCLUSIVE",
+        "excluded_by_track1_export_bridge": true,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "excluded_companion_or_retired_artifact_23",
+        "rows": 23,
+        "size_bytes": 1954,
+        "classification": "TRACK3_EXCLUSIVE",
+        "excluded_by_track1_export_bridge": true,
+        "note": "Excluded out-of-scope or retired artifact (see companion SSRN 7742641 / Zenodo 10.5281/zenodo.24452362)."
+      },
+      {
+        "filename": "open_vectors_scorecard_log.csv",
+        "rows": 10,
+        "size_bytes": 1647,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "RV-01..10 & SM-01..07 scorecard"
+      },
+      {
+        "filename": "organization_governance_archetypes_log.csv",
+        "rows": 5,
+        "size_bytes": 540,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "5 governance archetypes summary"
+      },
+      {
+        "filename": "post_merge_failures_and_reverts_log.csv",
+        "rows": 76,
+        "size_bytes": 27973,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "76 post-merge failure/revert records"
+      },
+      {
+        "filename": "raw_dataset_inventory_log.csv",
+        "rows": 27,
+        "size_bytes": 2505,
+        "classification": "CATALOGED_ONLY_UNUSED_IN_TRACK1",
+        "excluded_by_track1_export_bridge": false,
+        "note": "27-file raw inventory table"
+      },
+      {
+        "filename": "raw_patch_unaddressed_warnings_log.csv",
+        "rows": 1686,
+        "size_bytes": 1053843,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "1,686 unaddressed merged diff-hunk warnings"
+      },
+      {
+        "filename": "repo_architectural_constraints_ledger.csv",
+        "rows": 300,
+        "size_bytes": 32747,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "Bare-git repo architectural constraint tiers"
+      },
+      {
+        "filename": "review_bot_reputation_and_brain_log.csv",
+        "rows": 17,
+        "size_bytes": 1576,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "17 review-bot reputation/brain summaries"
+      },
+      {
+        "filename": "swe_prbench_rvs_breakdown_log.csv",
+        "rows": 13,
+        "size_bytes": 869,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "SWE-PRBench 350-PR RVS breakdown"
+      },
+      {
+        "filename": "szz_defect_traceability_ledger.csv",
+        "rows": 10410,
+        "size_bytes": 2455927,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "10,410 rows (10,401 unique PRs) across 280 SZZ repos"
+      },
+      {
+        "filename": "track1_bot_first_zeroinline_and_yield_ledger.csv",
+        "rows": 6004,
+        "size_bytes": 920630,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18b ZeroInline absorption & 3-arm same-repo defect yield ledger"
+      },
+      {
+        "filename": "track1_rii_ablation_comparison.csv",
+        "rows": 10,
+        "size_bytes": 5397,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18c RII_r ablation & MRR/DeLong/CV comparison"
+      },
+      {
+        "filename": "track1_tse_bot_first_causal_audit_log.csv",
+        "rows": 18,
+        "size_bytes": 3226,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18 M1 causal Bot-First contrasts & MH ORs"
+      },
+      {
+        "filename": "track1_tse_jev_subregime_and_30d_szz_log.csv",
+        "rows": 3564,
+        "size_bytes": 962234,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18 M4 Jev sub-regime & refreshed bare-git SZZ ledger"
+      },
+      {
+        "filename": "track1_tse_line_level_git_blame_szz_audit_log.csv",
+        "rows": 240,
+        "size_bytes": 42332,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18 M3 N=233 deterministic git blame SZZ validation"
+      },
+      {
+        "filename": "track1_tse_multivariable_regression_log.csv",
+        "rows": 31,
+        "size_bytes": 3607,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18 M3 N=5,916 SZZ logit & Cox PH models"
+      },
+      {
+        "filename": "track1_tse_sast_expanded_szz_log.csv",
+        "rows": 652,
+        "size_bytes": 124270,
+        "classification": "TRACK1_PRIMARY_CORE",
+        "excluded_by_track1_export_bridge": false,
+        "note": "p18 M2 58-repo SAST bare-git SZZ ledger"
+      },
+      {
+        "filename": "trimodal_jev_eval_manifest_log.csv",
+        "rows": 1069,
+        "size_bytes": 248560,
+        "classification": "TRACK1_SUPPORTING_CONTEXT",
+        "excluded_by_track1_export_bridge": false,
+        "note": "1,069 frozen artifacts manifest (Arm B/C/D pending API)"
+      }
+    ]
+  },
+  "audit_b2_jev_power": {
+    "deterrence_benchmark_pp": -23.34,
+    "paired_subregime_contrasts": [
+      {
+        "bot_family": "jev_decision_model_linter",
+        "author_origin": "Coding_Agent",
+        "clean_k_n": "10/18",
+        "clean_merge_pct": 55.56,
+        "flagged_k_n": "23/40",
+        "flagged_merge_pct": 57.5,
+        "diff_pp": 1.94,
+        "fisher_p": 1.0,
+        "asymptotic_z_power_pct": 5.22,
+        "exact_fisher_power_pct": 4.31,
+        "exact_fisher_power_for_minus23_34pp_pct": 35.2,
+        "cohens_h_required_80pct": 0.7952,
+        "asymptotic_mde_80_down_pp": -37.14,
+        "asymptotic_mde_80_up_pp": 33.81,
+        "exact_fisher_mde_80_down_pp": -38.9,
+        "exact_fisher_mde_80_up_pp": 35.18,
+        "power_classification": "UNDERPOWERED_EXPLORATORY"
+      },
+      {
+        "bot_family": "jev_decision_model_linter",
+        "author_origin": "Human_Engineer",
+        "clean_k_n": "26/31",
+        "clean_merge_pct": 83.87,
+        "flagged_k_n": "46/76",
+        "flagged_merge_pct": 60.53,
+        "diff_pp": -23.34,
+        "fisher_p": 0.023297181095730028,
+        "asymptotic_z_power_pct": 70.44,
+        "exact_fisher_power_pct": 63.95,
+        "exact_fisher_power_for_minus23_34pp_pct": 63.93,
+        "cohens_h_required_80pct": 0.597,
+        "asymptotic_mde_80_down_pp": -26.54,
+        "asymptotic_mde_80_up_pp": 14.82,
+        "exact_fisher_mde_80_down_pp": -28.01,
+        "exact_fisher_mde_80_up_pp": 15.23,
+        "power_classification": "MODERATELY_POWERED_SIGNIFICANT (60-79% exact Fisher)"
+      },
+      {
+        "bot_family": "jev_pr_risk_histogram",
+        "author_origin": "Coding_Agent",
+        "clean_k_n": "129/132",
+        "clean_merge_pct": 97.73,
+        "flagged_k_n": "129/131",
+        "flagged_merge_pct": 98.47,
+        "diff_pp": 0.75,
+        "fisher_p": 1.0,
+        "asymptotic_z_power_pct": 7.3,
+        "exact_fisher_power_pct": 1.72,
+        "exact_fisher_power_for_minus23_34pp_pct": 100.0,
+        "cohens_h_required_80pct": 0.3455,
+        "asymptotic_mde_80_down_pp": -7.87,
+        "asymptotic_mde_80_up_pp": null,
+        "exact_fisher_mde_80_down_pp": -8.31,
+        "exact_fisher_mde_80_up_pp": null,
+        "power_classification": "POWERED_NULL_AGAINST_DETERRENCE_BENCHMARK"
+      },
+      {
+        "bot_family": "jev_review_router",
+        "author_origin": "Human_Engineer",
+        "clean_k_n": "10/10",
+        "clean_merge_pct": 100.0,
+        "flagged_k_n": "31/41",
+        "flagged_merge_pct": 75.61,
+        "diff_pp": -24.39,
+        "fisher_p": 0.17818310650324598,
+        "asymptotic_z_power_pct": 81.92,
+        "exact_fisher_power_pct": 18.0,
+        "exact_fisher_power_for_minus23_34pp_pct": 14.03,
+        "cohens_h_required_80pct": 0.9881,
+        "asymptotic_mde_80_down_pp": -22.57,
+        "asymptotic_mde_80_up_pp": null,
+        "exact_fisher_mde_80_down_pp": -36.86,
+        "exact_fisher_mde_80_up_pp": null,
+        "power_classification": "UNDERPOWERED_EXPLORATORY"
+      }
+    ],
+    "single_arm_subregime_cells": [
+      {
+        "bot_family": "jev_loop_review_gate",
+        "author_origin": "Human_Engineer",
+        "arm": "Jev_Flagged",
+        "n_prs": 1,
+        "merged_k": 0,
+        "merge_pct": 0.0,
+        "merge_ci95": [
+          0.0,
+          79.35
+        ],
+        "n_repos": 1,
+        "contrast_feasible": false,
+        "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+      },
+      {
+        "bot_family": "jev_pr_risk_histogram",
+        "author_origin": "Human_Engineer",
+        "arm": "Jev_Flagged",
+        "n_prs": 22,
+        "merged_k": 18,
+        "merge_pct": 81.82,
+        "merge_ci95": [
+          61.48,
+          92.69
+        ],
+        "n_repos": 4,
+        "contrast_feasible": false,
+        "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+      },
+      {
+        "bot_family": "jev_taste_policy_gate",
+        "author_origin": "Coding_Agent",
+        "arm": "Jev_Clean",
+        "n_prs": 18,
+        "merged_k": 4,
+        "merge_pct": 22.22,
+        "merge_ci95": [
+          9.0,
+          45.21
+        ],
+        "n_repos": 1,
+        "contrast_feasible": false,
+        "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+      },
+      {
+        "bot_family": "jev_way_of_working_advisor",
+        "author_origin": "Human_Engineer",
+        "arm": "Jev_Flagged",
+        "n_prs": 1,
+        "merged_k": 0,
+        "merge_pct": 0.0,
+        "merge_ci95": [
+          0.0,
+          79.35
+        ],
+        "n_repos": 1,
+        "contrast_feasible": false,
+        "power_classification": "UNPOWERED_SINGLE_ARM_NO_CONTRAST"
+      }
+    ],
+    "refreshed_bare_git_szz_horizon_power": [
+      {
+        "horizon": "active_repo_horizon_14d_all",
+        "jev_flagged_k_n": "68/111",
+        "jev_flagged_szz_pct": 61.26,
+        "jev_clean_k_n": "60/92",
+        "jev_clean_szz_pct": 65.22,
+        "crude_fisher_p": 0.6614130430770782,
+        "within_repo_mh_or": 2.4734,
+        "within_repo_mh_p": 0.1087614317285849,
+        "matched_repos": 5,
+        "asymptotic_z_power_pct": 8.96,
+        "exact_fisher_power_pct": 7.56,
+        "cohens_h_required_80pct": 0.395,
+        "asymptotic_mde_80_down_pp": -19.5,
+        "asymptotic_mde_80_up_pp": 17.16
+      },
+      {
+        "horizon": "active_repo_horizon_14d_cold",
+        "jev_flagged_k_n": "14/45",
+        "jev_flagged_szz_pct": 31.11,
+        "jev_clean_k_n": "46/68",
+        "jev_clean_szz_pct": 67.65,
+        "crude_fisher_p": 0.000219621673804179,
+        "within_repo_mh_or": 1.1429,
+        "within_repo_mh_p": 0.8594541633560155,
+        "matched_repos": 4,
+        "asymptotic_z_power_pct": 97.34,
+        "exact_fisher_power_pct": 96.25,
+        "cohens_h_required_80pct": 0.5384,
+        "asymptotic_mde_80_down_pp": -26.48,
+        "asymptotic_mde_80_up_pp": 21.49
+      },
+      {
+        "horizon": "active_repo_horizon_30d_all",
+        "jev_flagged_k_n": "0/1",
+        "jev_flagged_szz_pct": 0.0,
+        "jev_clean_k_n": "1/1",
+        "jev_clean_szz_pct": 100.0,
+        "crude_fisher_p": 1.0,
+        "within_repo_mh_or": null,
+        "within_repo_mh_p": 0.31731050786291115,
+        "matched_repos": 1,
+        "asymptotic_z_power_pct": 59.22,
+        "exact_fisher_power_pct": 0.0,
+        "cohens_h_required_80pct": 3.962,
+        "asymptotic_mde_80_down_pp": null,
+        "asymptotic_mde_80_up_pp": null
+      },
+      {
+        "horizon": "active_repo_horizon_30d_cold",
+        "jev_flagged_k_n": "0/0",
+        "jev_flagged_szz_pct": 0.0,
+        "jev_clean_k_n": "0/0",
+        "jev_clean_szz_pct": 0.0,
+        "crude_fisher_p": 1.0,
+        "within_repo_mh_or": null,
+        "within_repo_mh_p": 1.0,
+        "matched_repos": 0,
+        "asymptotic_z_power_pct": 0.0,
+        "exact_fisher_power_pct": 0.0,
+        "cohens_h_required_80pct": 0.0,
+        "asymptotic_mde_80_down_pp": null,
+        "asymptotic_mde_80_up_pp": null
+      },
+      {
+        "horizon": "snapshot_horizon_30d_all",
+        "jev_flagged_k_n": "7/104",
+        "jev_flagged_szz_pct": 6.73,
+        "jev_clean_k_n": "45/77",
+        "jev_clean_szz_pct": 58.44,
+        "crude_fisher_p": 1.154601965566168e-14,
+        "within_repo_mh_or": 1.1924,
+        "within_repo_mh_p": 0.8224122685977342,
+        "matched_repos": 4,
+        "asymptotic_z_power_pct": 100.0,
+        "exact_fisher_power_pct": 100.0,
+        "cohens_h_required_80pct": 0.4212,
+        "asymptotic_mde_80_down_pp": -20.89,
+        "asymptotic_mde_80_up_pp": 19.41
+      },
+      {
+        "horizon": "snapshot_horizon_30d_cold",
+        "jev_flagged_k_n": "4/98",
+        "jev_flagged_szz_pct": 4.08,
+        "jev_clean_k_n": "43/75",
+        "jev_clean_szz_pct": 57.33,
+        "crude_fisher_p": 9.658660088106383e-16,
+        "within_repo_mh_or": 1.4216,
+        "within_repo_mh_p": 0.6842684905389291,
+        "matched_repos": 3,
+        "asymptotic_z_power_pct": 100.0,
+        "exact_fisher_power_pct": 100.0,
+        "cohens_h_required_80pct": 0.4298,
+        "asymptotic_mde_80_down_pp": -21.28,
+        "asymptotic_mde_80_up_pp": 19.94
+      }
+    ]
+  }
+}
